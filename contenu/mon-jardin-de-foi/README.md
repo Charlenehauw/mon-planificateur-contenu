@@ -84,3 +84,10 @@ et **3 sans personne, uniquement sur fond aux couleurs de la marque (pas de déc
 - Les 5 reels de 12h30 se font aussi avec `histoires.mjs` (texte, carte, liste, verset…), sans photo.
 - (22/11) Fond des vidéos : le fond d'avant (dégradé + petits points lumineux), **sans fleurs qui flottent**. Rythme **plus rapide**
   (facteur `vitesse` 0,8 par défaut ; mettre 0,95–1,15 si une vidéo passe sous 10 s). « Honorer les parents » → « Maintenir le lien familial ».
+
+## Nouvelle palette de fonds (29 novembre 2026)
+Demande de Cha' : transition douce vers son identité premium bordeaux/rose (voir `contenu/identite-premium/`).
+- Fond foncé (`fonce`, et alias nuit/mauve/sombre) : bordeaux **#881144** (dégradé #b0336d → #881144 → #640b33), textes crème rosée #FFE4D8, accents rose doux #ffb3d2 / #ff9fc9.
+- Fond clair (`clair`, `grille`) : rose **#FF69B4** adouci (dégradé #ffd3e6 → #ffa9d1 → #ff8cc2), textes bordeaux #881144 / #5e0a2e.
+- Ancienne palette poudre/mauve (#fdf1f4, #86385a, #a34d6b, #5c2740) remplacée dans `outils/histoires.mjs` et `outils/carrousels.mjs`. Polices inchangées.
+- S'applique à partir de la semaine du 7 décembre 2026.

@@ -32,15 +32,15 @@ function fleurMini(i, k, c) {
 }
 
 function decor(i, sombre, k) {
-  const trait = sombre ? '#e8a3b9' : '#a34d6b';
+  const trait = sombre ? '#ffb3d2' : '#881144';
   const op = sombre ? 0.55 : 0.35;
   const cote = i % 2 === 0;
   return `<svg class="decor" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}">
     <defs>
       <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" stitchTiles="stitch"/><feColorMatrix values="0 0 0 0 0.35  0 0 0 0 0.15  0 0 0 0 0.25  0 0 0 .55 0"/></filter>
       <radialGradient id="lum" cx="${cote ? 22 : 78}%" cy="18%" r="75%">
-        <stop offset="0" stop-color="${sombre ? '#a34d6b' : '#ffffff'}"/>
-        <stop offset="1" stop-color="${sombre ? '#4e1f35' : '#f9e3ea'}"/>
+        <stop offset="0" stop-color="${sombre ? '#b0336d' : '#ffd3e6'}"/>
+        <stop offset="1" stop-color="${sombre ? '#640b33' : '#ff9cc9'}"/>
       </radialGradient>
     </defs>
     <rect width="${W}" height="${H}" fill="url(#lum)"/>
@@ -52,7 +52,7 @@ function decor(i, sombre, k) {
 }
 
 function contenu(s, sombre) {
-  const c = sombre ? '#e8a3b9' : '#a34d6b';
+  const c = sombre ? '#ffb3d2' : '#881144';
   const kicker = s.kicker ? `<div class="kicker"><span></span>${sansEmoji(s.kicker)}<span></span></div>` : '';
   const sep = `<div class="sep"><span></span>${fleurLigne ? `<svg viewBox="-26 -26 52 52">${fleurLigne({ r: 18, couleur: c, epaisseur: 2.4 })}</svg>` : ''}<span></span></div>`;
   switch (s.type) {
@@ -82,11 +82,11 @@ function page(s, i, n, k) {
   return `<!doctype html><html><head><meta charset="utf-8"><style>${css}
   body { width:${W}px; height:${H}px; overflow:hidden; position:relative; }
   .decor { position:absolute; inset:0; }
-  .theme { position:absolute; inset:0; --t:${sombre ? '#fdf1f4' : '#86385a'}; --x:${sombre ? '#fbe7ee' : '#5c2740'}; --a:${sombre ? '#e8a3b9' : '#a34d6b'}; }
+  .theme { position:absolute; inset:0; --t:${sombre ? '#FFE4D8' : '#881144'}; --x:${sombre ? '#fbe7ee' : '#5e0a2e'}; --a:${sombre ? '#ffb3d2' : '#881144'}; }
   .entete { position:absolute; top:${STORY ? 230 : 100}px; left:0; right:0; text-align:center; font-weight:600; letter-spacing:.42em; text-transform:uppercase; font-size:19px; color:var(--a); }
   .photo { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:50% 25%; }
-  .cadre-ph { position:absolute; inset:44px; border:1.6px solid rgba(232,163,185,.7); border-radius:6px; }
-  .cadre-ph::after { content:''; position:absolute; inset:10px; border:.8px solid rgba(232,163,185,.5); border-radius:4px; }
+  .cadre-ph { position:absolute; inset:44px; border:1.6px solid rgba(255,159,201,.7); border-radius:6px; }
+  .cadre-ph::after { content:''; position:absolute; inset:10px; border:.8px solid rgba(255,159,201,.5); border-radius:4px; }
   .voile { position:absolute; inset:0; background:linear-gradient(180deg, rgba(63,26,44,.05) 0%, rgba(63,26,44,.15) 35%, rgba(63,26,44,.82) 62%, rgba(63,26,44,.94) 100%); }
   .zone { position:absolute; top:${s.photo ? Math.round(H * 0.5) : (STORY ? 330 : 235)}px; bottom:${STORY ? (s.sticker ? 860 : 420) : 275}px; left:130px; right:130px; display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center; color:var(--x); }
   .kicker { display:flex; align-items:center; gap:22px; font-weight:600; font-size:22px; letter-spacing:.34em; text-transform:uppercase; color:var(--a); margin-bottom:46px; }
