@@ -9,7 +9,8 @@ background:radial-gradient(300px 560px at -60px 560px,rgba(255,105,180,.55),tran
 .s{font-size:38px;line-height:1.45;color:#FFE9E3;opacity:.94}
 .sc{font-family:'Playfair Display';font-style:italic;color:#FFE9E3;font-size:50px}
 .ar{font-family:Amiri;color:#E6BE95;font-size:84px}
-.w{position:absolute;left:90px;right:90px}
+.w{position:absolute;left:90px;right:90px;text-align:center}
+.row,.card .row{text-align:left}.grid .card{text-align:left}
 .c{text-align:center}
 .card{background:linear-gradient(180deg,#fffaf8,#fde6dd);border-radius:44px;box-shadow:0 24px 60px rgba(30,0,10,.35);color:#881144}
 .card h3{text-wrap:balance;font-family:'Playfair Display';font-weight:500;font-size:44px;line-height:1.15}
@@ -17,7 +18,7 @@ background:radial-gradient(300px 560px at -60px 560px,rgba(255,105,180,.55),tran
 .row{display:flex;gap:34px;align-items:center;padding:40px 44px;margin-bottom:28px}
 .em{font-size:62px;flex:none;width:76px;text-align:center}
 .tag{flex:none;min-width:150px;padding:14px 18px;border-radius:20px;background:#881144;color:#FFE9E3;font-weight:600;font-size:24px;text-align:center;line-height:1.25}
-.li{display:flex;gap:28px;font-size:40px;line-height:1.4;margin-bottom:30px}.li b{color:#FF69B4;font-weight:400;flex:none}
+.lst{display:inline-flex;flex-direction:column;text-align:left;max-width:860px}.li{display:flex;gap:28px;font-size:40px;line-height:1.4;margin-bottom:30px}.li b{color:#FF69B4;font-weight:400;flex:none}
 .btn{display:inline-block;padding:36px 64px;border-radius:999px;background:linear-gradient(90deg,#FFE9E3,#FFD3E2);color:#881144;font-weight:600;font-size:44px;box-shadow:0 20px 50px rgba(30,0,10,.4)}
 .sep{width:300px;height:1.5px;margin:0 auto;background:linear-gradient(90deg,transparent,#E6BE95,transparent)}
 .grid{display:grid;grid-template-columns:1fr 1fr;gap:30px}.grid .card{padding:40px 36px}.grid .card h3{font-size:44px;margin-top:14px}.grid .card p{font-size:27px}
@@ -49,12 +50,12 @@ const Q=[
 <p style="font-size:36px;color:#5e0a2a;margin-top:36px">Puis je me suis dit que d'autres sœurs vivaient la même chose. Alors je vous l'ai ouvert 🫶</p></div>
 <div class="s" style="margin-top:60px;font-size:32px">Un projet bénéfique qui participe<br>à notre projet de hijra, in shaa Allah 🌍</div></div>`,
 `<div class="w" style="top:430px"><div class="k">Ici, tu trouveras</div><div class="t" style="margin-top:40px">Un jardin<br><i>pour ta foi</i></div></div>
-<div class="w" style="top:970px">
+<div class="w" style="top:970px"><div class="lst">
 <div class="li"><b>✦</b><span>Des rappels doux, des versets et des hadiths sourcés</span></div>
 <div class="li"><b>✦</b><span>Du bien-être et du glow up, selon la sunnah</span></div>
 <div class="li"><b>✦</b><span>Le post-partum et la vie de maman</span></div>
 <div class="li"><b>✦</b><span>L'organisation et la préparation du Ramadan</span></div>
-<div class="li"><b>✦</b><span>Des récitations du Coran</span></div>
+<div class="li"><b>✦</b><span>Des récitations du Coran</span></div></div>
 <div class="sc c" style="margin-top:70px">Bienvenue chez toi 🌸</div></div>`];
 const ACC=b64('sources/tel-accueil.png'),GR=b64('sources/tel-gratuit.png');
 const A=[
@@ -75,10 +76,10 @@ const A=[
 <div class="card"><div class="em" style="text-align:left">🤍</div><h3>Apprendre</h3><p>Bases, tawhid, hadiths, espace femme</p></div>
 <div class="card"><div class="em" style="text-align:left">🌷</div><h3>Journal</h3><p>Carnet du soir, intentions, humeurs</p></div>
 <div class="card"><div class="em" style="text-align:left">✨</div><h3>Glow up</h3><p>Habitudes, routines, défis, budget</p></div></div>`,
-`<div class="w" style="top:300px"><div style="display:inline-block;padding:18px 36px;border-radius:999px;background:#FF69B4;color:#4a0718;font-weight:700;font-size:34px">🎁 GRATUIT</div>
-<div class="k" style="margin-top:44px;padding-left:0">Version découverte</div><div class="t" style="margin-top:30px">Coran +<br>Apprendre</div>
-<div class="s" style="margin-top:40px;max-width:820px">Lis le Coran en arabe et en français, écoute chaque sourate et découvre les bases de ta religion.</div></div>
-<img src="${GR}" style="position:absolute;left:250px;width:640px;top:1000px">`,
+`<div class="w" style="top:230px"><div style="display:inline-block;padding:18px 36px;border-radius:999px;background:#FF69B4;color:#4a0718;font-weight:700;font-size:34px">🎁 GRATUIT</div>
+<div class="k" style="margin-top:44px">Version découverte</div><div class="t" style="margin-top:30px">Coran +<br>Apprendre</div>
+<div class="s" style="margin-top:40px">Lis le Coran en arabe et en français, écoute chaque sourate et découvre les bases de ta religion.</div></div>
+<img src="${GR}" style="position:absolute;left:290px;width:540px;top:960px">`,
 `<div class="w c" style="top:300px"><div class="k">Ton accès complet</div><div class="t" style="margin-top:36px;font-style:italic;font-size:100px">Mon Jardin de Foi</div></div>
 <div class="w card" style="top:680px;padding:60px 64px">
 ${['Accès à vie, paiement unique','Sur téléphone, tablette et ordinateur','Tes données restent sur ton appareil','Coran, prières, jeûnes, apprentissages','Journal, glow up, budget, routines','9 ambiances au choix'].map(x=>`<div style="display:flex;gap:22px;font-size:36px;color:#4a0a20;margin:16px 0"><span style="color:#C24366">✓</span>${x}</div>`).join('')}
