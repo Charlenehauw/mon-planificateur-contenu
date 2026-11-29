@@ -148,7 +148,8 @@ function compiler(h) {
         if (p.karaoke) kara += `<div class="kara" ${A(t(x), 'fade', 0.2, fin)}>${mots.map((m, j) => `<span ${A(t(x + 0.1 + (pas - 0.5) * j / mots.length), 'kara', (pas - 0.5) / mots.length)}>${esc(m)}</span>`).join(' ')}</div>`;
       });
       d = p.d || 0.8 + N * pas + 1.0;
-      html = `<div class="ckl"><div class="ck-h"><div class="kk">${esc(p.titre)}</div><div class="barre"><i data-prog="${ts.join(',')}" data-n="${N}"></i></div><div class="cpt" data-prog="${ts.join(',')}" data-n="${N}"></div></div>
+      const dy = N <= 5 ? Math.max(0, Math.round((960 - (176 + 92 * N)) / 2 - 70)) : 0;
+      html = `<div class="ckl" style="--dy:${dy}px"><div class="ck-h"><div class="kk">${esc(p.titre)}</div><div class="barre"><i data-prog="${ts.join(',')}" data-n="${N}"></i></div><div class="cpt" data-prog="${ts.join(',')}" data-n="${N}"></div></div>
         <div class="ck-v"><div class="ck-l" data-defile="${ts.join(',')}">${cartes}</div></div>${kara}</div>`;
     } else if (p.type === 'compte') {
       const dd = p.dDefil || 2.2; let x = 0.3;
@@ -283,14 +284,14 @@ function page(h, c) {
   .onde i{width:4px;border-radius:3px;background:var(--a);height:6px;display:block}
   .verset .rec{position:absolute;bottom:70px;left:0;right:0;font-size:11px;letter-spacing:.2em;opacity:.7}
   .textes{display:flex;flex-direction:column;gap:22px;padding:0 44px}
-  .textes .ln{font-family:var(--titre);font-size:46px;line-height:1.15;color:var(--t);font-weight:600}
+  .textes .ln{text-wrap:balance;font-family:var(--titre);font-size:46px;line-height:1.15;color:var(--t);font-weight:600}
   .textes .ln b{color:var(--a);font-weight:700}
-  .liste .ti{font-family:var(--titre);font-size:44px;color:var(--t);margin-bottom:26px;font-weight:600}
-  .liste .li{display:flex;align-items:center;gap:16px;font-size:21px;font-weight:600;margin:12px 0;text-align:left}
+  .liste .ti{text-wrap:balance;max-width:440px;font-family:var(--titre);font-size:44px;color:var(--t);margin-bottom:26px;font-weight:600}
+  .liste .li{display:flex;align-items:center;gap:16px;font-size:24px;font-weight:600;margin:12px 0;text-align:left}
   .liste svg{width:36px;height:36px;flex:none}.rond{fill:none;stroke:var(--a);stroke-width:1.4px;vector-effect:non-scaling-stroke}
   .ck{fill:none;stroke:var(--a);stroke-width:3px;vector-effect:non-scaling-stroke;stroke-linecap:round;stroke-linejoin:round}
   .fin{display:flex;flex-direction:column;align-items:center;padding:0 50px}.fin .logo{width:100px;height:100px}
-  .fin .ti{margin-top:20px;font-family:var(--titre);font-size:42px;line-height:1.15;color:var(--t);font-weight:600}
+  .fin .ti{text-wrap:balance;margin-top:20px;font-family:var(--titre);font-size:42px;line-height:1.15;color:var(--t);font-weight:600}
   .fin .cta{margin-top:28px;font-size:13px;letter-spacing:.24em;text-transform:uppercase;font-weight:700;color:var(--a);border:1px solid var(--a);border-radius:40px;padding:13px 26px}
   .fin .sig{margin-top:40px;font-size:12px;letter-spacing:.22em;font-weight:700;color:var(--a)}
   .pts{width:100%;height:100%;position:relative;display:flex;flex-direction:column;align-items:center;padding-top:110px}
@@ -307,10 +308,11 @@ function page(h, c) {
   .ico{width:290px;height:290px;margin-top:46px}.ico svg,.ck-i svg{width:100%;height:100%}
   .dots-p{position:absolute;bottom:90px;display:flex;gap:8px}.dots-p i{width:8px;height:8px;border-radius:50%;background:var(--a);opacity:.3;display:block}.dots-p i.on{opacity:1;width:22px;border-radius:5px}
   .ckl{width:100%;height:100%;position:relative}
-  .ck-h{position:absolute;top:70px;left:40px;right:40px;z-index:3;display:flex;flex-direction:column;align-items:center;gap:10px}
+  .ck-h .kk{font-family:var(--titre);font-size:34px;letter-spacing:0;text-transform:none;font-weight:600;color:var(--t);margin-bottom:6px}
+  .ck-h{position:absolute;top:calc(70px + var(--dy,0px));left:40px;right:40px;z-index:3;display:flex;flex-direction:column;align-items:center;gap:10px}
   .barre{width:100%;height:6px;border-radius:6px;background:rgba(136,17,68,.18);overflow:hidden}.barre i{display:block;height:100%;width:0;background:var(--a);border-radius:6px}
   .cpt{font-size:13px;font-weight:700;color:var(--a);align-self:flex-end;margin-top:-4px}
-  .ck-v{position:absolute;top:168px;left:0;right:0;height:590px;overflow:hidden;-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 22px,#000 92%,transparent 100%)}
+  .ck-v{position:absolute;top:calc(168px + var(--dy,0px));left:0;right:0;height:590px;overflow:hidden;-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 22px,#000 92%,transparent 100%)}
   .ck-l{position:absolute;top:22px;left:30px;right:30px;display:flex;flex-direction:column;gap:14px}
   .ck-c{display:flex;align-items:center;gap:14px;background:#fffafb;border:1.5px solid #f1cdd9;border-radius:20px;padding:14px 16px;text-align:left;box-shadow:0 8px 22px rgba(136,17,68,.12)}
   .box{width:40px;height:40px;flex:none}.box svg{width:100%;height:100%}
@@ -329,7 +331,7 @@ function page(h, c) {
   .ecrit{margin-top:26px;font-size:30px;line-height:1.35;font-weight:700;color:#5e0a2e;max-width:460px;min-height:40px}
   .ecrit mark{background:#fff3b0;color:#5e0a2e;padding:0 6px;border-radius:6px}
   .mp{display:inline-block;opacity:0;padding:0 2px;border-radius:8px}
-  .mp.hl{background:linear-gradient(transparent 55%,${clair ? 'rgba(255,255,255,.6)' : 'rgba(255,228,216,.35)'} 55%) no-repeat 0 0/0% 100%}
+  .mp.hl{background:linear-gradient(transparent 55%,${clair ? 'rgba(255,255,255,.6)' : 'rgba(255,105,180,.5)'} 55%) no-repeat 0 0/0% 100%}
   .burst{position:absolute;left:50%;top:50%;width:150%;height:150%;transform:translate(-50%,-50%);pointer-events:none;overflow:visible;opacity:0}
   .burst line{stroke:${clair ? '#881144' : '#FFE4D8'};stroke-width:3.5;stroke-linecap:round}
   .box,.ico,.gros{position:relative}
