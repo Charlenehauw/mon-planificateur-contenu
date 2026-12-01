@@ -1,0 +1,52 @@
+{
+"scenes": [
+{
+"dur": 4.0,
+"type": "hook",
+"k": "Pomodoro ou time blocking ?",
+"T": "Et si ta méthode<br><em>n'était pas<br>la bonne</em> ?",
+"size": "m",
+"star": true
+},
+{
+"dur": 5.2,
+"type": "list",
+"T": "Tu te<br><em>reconnais</em> ?",
+"size": "m",
+"items": [
+"Tu testes, ça tient 3 jours",
+"Ta to-do déborde quand même",
+"Tu culpabilises de ne pas t'y tenir"
+]
+},
+{
+"dur": 3.6,
+"type": "big",
+"T": "Ce n'est pas toi.<br><span class=hl>C'est la méthode.</span>",
+"size": "m"
+},
+{
+"dur": 5.6,
+"type": "quiz",
+"k": "Mon quiz gratuit",
+"head": "Quiz · 2 min",
+"qnum": "Question 2/10",
+"question": "Ta journée commence. Tu…",
+"options": [
+"attaques la tâche la plus dure",
+"regardes ton agenda",
+"ouvres tes mails"
+],
+"pick": 1,
+"S": "10 questions<br>+ 5 prompts IA en bonus"
+},
+{
+"dur": 5.4,
+"type": "cta",
+"T": "Découvre<br><em>ta méthode</em>",
+"size": "m",
+"btn": "Commente QUIZ",
+"S": "je t'envoie le lien en privé"
+}
+]
+}

@@ -1,0 +1,49 @@
+{
+"scenes": [
+{
+"dur": 3.8,
+"type": "hook",
+"k": "Février touche à sa fin",
+"T": "Tu as encore<br>tout fait<br><em>toute seule</em> ?",
+"size": "m",
+"star": true
+},
+{
+"dur": 5.2,
+"type": "list",
+"T": "Et <em>pourtant</em>…",
+"size": "m",
+"items": [
+"Les mails s'empilent",
+"Les factures attendent",
+"Tes projets aussi"
+]
+},
+{
+"dur": 4.0,
+"type": "big",
+"T": "Tu n'as pas besoin<br>d'en faire plus.<br><span class=hl>Tu as besoin<br>d'aide.</span>",
+"size": "s"
+},
+{
+"dur": 5.4,
+"type": "list",
+"k": "Bras Droit",
+"T": "Je prends<br><em>en main</em>",
+"size": "m",
+"items": [
+"Tes mails et ton agenda",
+"Tes factures et tes relances",
+"Réseaux, projets, outils IA"
+]
+},
+{
+"type": "cta",
+"btn": "Commente BRAS DROIT",
+"S": "je t'envoie les détails en privé",
+"dur": 5.4,
+"T": "Mars,<br><em>plus légère</em> ?",
+"size": "m"
+}
+]
+}

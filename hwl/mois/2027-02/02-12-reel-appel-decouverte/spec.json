@@ -1,0 +1,47 @@
+{
+"scenes": [
+{
+"dur": 3.8,
+"type": "hook",
+"k": "Tu hésites à m'écrire ?",
+"T": "Voilà ce qui<br>se passe<br><em>pendant l'appel</em>",
+"size": "m",
+"star": true
+},
+{
+"dur": 5.8,
+"type": "list",
+"k": "Appel découverte · gratuit",
+"T": "En <em>3 étapes</em>",
+"numbered": true,
+"items": [
+"Tu me racontes ta semaine",
+"On liste ce qui te pèse",
+"Ton plan sur mesure"
+]
+},
+{
+"dur": 4.4,
+"type": "big",
+"T": "<span class=hl>Sans engagement.</span>",
+"size": "m",
+"B": "Tu repars avec une idée claire de <b>ce que tu peux déléguer</b>."
+},
+{
+"dur": 4.0,
+"type": "text",
+"k": "Pour qui ?",
+"T": "Celles qui<br>manquent<br><em>de temps</em>",
+"size": "m",
+"B": "Pas de clientes ni d'idées : <b>de temps</b>."
+},
+{
+"type": "cta",
+"btn": "Commente BRAS DROIT",
+"S": "je t'écris en privé",
+"dur": 5.4,
+"T": "On cale<br><em>ton appel</em> ?",
+"size": "m"
+}
+]
+}

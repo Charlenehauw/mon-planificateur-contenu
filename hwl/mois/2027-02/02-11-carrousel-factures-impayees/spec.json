@@ -1,0 +1,58 @@
+{
+"slides": [
+{
+"type": "cover",
+"kicker": "Expertise · Entre professionnels",
+"title": "Facture impayée :<br><em>ce que dit la loi</em>",
+"ill": "facture",
+"spark": true
+},
+{
+"type": "stat",
+"kicker": "Le délai par défaut",
+"big": "30 J",
+"body": "Sans accord particulier, ton client pro a <b>30 jours</b> après la réalisation de ta prestation pour te payer.",
+"src": "service-public.gouv.fr, fiche F23211 (vérifiée le 7 août 2026)"
+},
+{
+"type": "stat",
+"kicker": "Le délai maximum convenu",
+"big": "60 J",
+"body": "après la date d'émission de la facture, s'il est prévu au contrat (ou <b>45 jours fin de mois</b>).",
+"src": "service-public.gouv.fr, fiche F23211 (vérifiée le 7 août 2026)"
+},
+{
+"type": "stat",
+"kicker": "Frais de recouvrement",
+"big": "40 €",
+"body": "C'est l'indemnité forfaitaire due <b>pour chaque facture payée en retard</b>, en plus des pénalités.",
+"src": "service-public.gouv.fr, fiche F23211 (vérifiée le 7 août 2026)"
+},
+{
+"type": "text",
+"kicker": "Bon à savoir",
+"title": "Pénalités : <em>sans rappel</em>",
+"body": "Les pénalités de retard courent <b>dès le lendemain de l'échéance</b>, sans rappel ni mise en demeure. Leur taux ne peut pas être inférieur à <span class=\"hl\"><b>3 fois le taux d'intérêt légal</b></span>.",
+"ill": "horloge"
+},
+{
+"type": "text",
+"kicker": "Ta checklist",
+"title": "Sur tes factures <em>et tes CGV</em>",
+"body": "Pour pouvoir t'en servir :",
+"cards": [
+"Le délai de paiement",
+"L'indemnité de 40 €",
+"Les pénalités de retard (CGV)",
+"Une relance prévue dès J+1"
+]
+},
+{
+"type": "cta",
+"title": "Pas le temps <em>de relancer</em> ?",
+"btn": "Enregistre",
+"script": "Les relances, c'est mon métier.",
+"note": "Infos générales au 01/12/2026 · vérifie sur service-public.gouv.fr"
+}
+]
+}

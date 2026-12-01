@@ -1,0 +1,60 @@
+{
+"slides": [
+{
+"type": "cover",
+"kicker": "Routine admin",
+"title": "Ton admin en <em>20 min</em> par jour",
+"ill": "horloge",
+"spark": true
+},
+{
+"type": "text",
+"kicker": "Le vrai problème",
+"title": "L'admin <em>en vrac</em>",
+"body": "Un mail par-ci, une facture par-là… et le soir, tout est encore ouvert. Ce n'est pas un manque de volonté : <b>c'est un manque de créneau</b>.",
+"ill": "inbox"
+},
+{
+"type": "text",
+"kicker": "Étape 1 · 5 min",
+"title": "Trie ta <em>boîte mail</em>",
+"body": "Pas besoin de tout lire. Pour chaque mail :",
+"cards": [
+"Moins de 2 min ? Je réponds",
+"Plus long ? Je planifie",
+"Inutile ? J'archive"
+]
+},
+{
+"type": "text",
+"kicker": "Étape 2 · 5 min",
+"title": "Factures <em>et relances</em>",
+"body": "Un coup d'œil rapide, chaque jour :",
+"cards": [
+"Ce qui est à facturer",
+"Ce qui arrive à échéance",
+"Qui relancer aujourd'hui"
+]
+},
+{
+"type": "text",
+"kicker": "Étape 3 · 5 min",
+"title": "Ton agenda <em>de demain</em>",
+"body": "Tu confirmes tes rendez-vous, tu bloques tes temps de travail… <b>et ton temps perso</b>.",
+"ill": "agenda"
+},
+{
+"type": "text",
+"kicker": "Étape 4 · 5 min",
+"title": "Ta to-do <em>en 3 lignes</em>",
+"body": "<b>3 priorités</b> pour demain, pas 15. Le reste attendra, et c'est ok.",
+"ill": "coeur"
+},
+{
+"type": "cta",
+"title": "Ta routine <em>express</em>",
+"btn": "Enregistre",
+"script": "Pas le temps de la mettre en place ?<br>C'est mon métier."
+}
+]
+}

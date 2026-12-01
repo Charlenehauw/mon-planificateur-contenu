@@ -1,0 +1,54 @@
+{
+"scenes": [
+{
+"dur": 4.0,
+"type": "hook",
+"k": "L'objection que j'entends souvent",
+"T": "« Le temps de<br>t'expliquer,<br><em>je l'aurai fait</em> »",
+"size": "m",
+"star": true
+},
+{
+"dur": 3.4,
+"type": "big",
+"T": "Vrai…<br><span class=hl>la première fois</span>.",
+"size": "m"
+},
+{
+"dur": 4.4,
+"type": "text",
+"k": "Au démarrage",
+"T": "On pose<br><em>tout</em>",
+"size": "m",
+"B": "Un brief, tes process, tes modèles. <b>Une seule fois.</b>"
+},
+{
+"dur": 4.4,
+"type": "text",
+"k": "Ensuite",
+"T": "Tu n'expliques<br><em>plus</em>",
+"size": "m",
+"B": "Je connais tes outils, tes habitudes, ton ton. <b>Tu valides, c'est tout.</b>"
+},
+{
+"dur": 5.4,
+"type": "list",
+"k": "Fais le calcul",
+"T": "30 min<br><em>par jour</em>",
+"size": "m",
+"items": [
+"= 2 h 30 par semaine",
+"= environ 10 h par mois",
+"rendues à ton métier (ou à toi)"
+]
+},
+{
+"type": "cta",
+"btn": "Commente BRAS DROIT",
+"S": "je t'envoie les détails en privé",
+"dur": 5.4,
+"T": "On s'y met<br><em>ensemble</em> ?",
+"size": "m"
+}
+]
+}

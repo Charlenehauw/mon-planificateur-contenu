@@ -1,0 +1,65 @@
+{
+"slides": [
+{
+"type": "cover",
+"kicker": "Wedding planners · Photographes",
+"title": "Avant la saison :<br><em>6 choses</em> à caler",
+"ill": "agenda",
+"spark": true
+},
+{
+"type": "text",
+"kicker": "Février",
+"title": "Le calme <em>avant le rush</em>",
+"body": "Les demandes de devis arrivent, la saison approche. <b>C'est maintenant</b> que tu poses ton organisation, pas en juin.",
+"ill": "horloge"
+},
+{
+"type": "text",
+"kicker": "Côté demandes",
+"title": "Tes réponses <em>prêtes</em>",
+"body": "Pour répondre vite, sans y passer tes soirées :",
+"cards": [
+"1 · Un modèle de réponse",
+"2 · Un devis type à personnaliser"
+]
+},
+{
+"type": "text",
+"kicker": "Côté argent",
+"title": "Acomptes <em>et soldes</em>",
+"body": "Pour ne courir après personne :",
+"cards": [
+"3 · Un échéancier par couple",
+"4 · Des relances prévues à l'avance"
+]
+},
+{
+"type": "text",
+"kicker": "Côté prestataires",
+"title": "<em>5 · Un seul</em> planning",
+"body": "Lieu, traiteur, fleuriste, DJ : un tableau partagé par mariage, avec les dates clés et les contacts. <b>Fini les infos éparpillées</b> dans 4 messageries.",
+"ill": "facture"
+},
+{
+"type": "text",
+"kicker": "Côté réseaux",
+"title": "<em>6 · Tes posts</em> programmés",
+"body": "Pendant la saison, tu n'auras pas le temps. Programme <b>un mois d'avance</b> maintenant : coulisses, conseils, préparatifs.",
+"ill": "inbox"
+},
+{
+"type": "text",
+"kicker": "Et surtout",
+"title": "Tes week-ends <em>off</em>",
+"body": "Bloque dès maintenant tes temps de repos dans ton agenda. Sinon, la saison les mangera.",
+"ill": "coeur"
+},
+{
+"type": "cta",
+"title": "Ta saison, <em>sans le chaos</em>",
+"btn": "Enregistre",
+"script": "Pas le temps de tout caler ?<br>C'est mon métier."
+}
+]
+}

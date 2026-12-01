@@ -1,0 +1,60 @@
+{
+"slides": [
+{
+"type": "cover",
+"kicker": "Ma méthode",
+"title": "Déléguer <em>sans perdre</em> le contrôle",
+"ill": "coeur",
+"spark": true
+},
+{
+"type": "text",
+"kicker": "La peur n°1",
+"title": "« Je vais <em>perdre la main</em> »",
+"body": "C'est une peur que j'entends souvent. Normal : tu confies ce que tu as construit. Alors voilà <b>comment je travaille, concrètement</b>.",
+"ill": "agenda"
+},
+{
+"type": "text",
+"kicker": "01 · Le brief",
+"title": "On part <em>de ta réalité</em>",
+"body": "Avant de commencer, on fait le tour ensemble :",
+"cards": [
+"Ce qui te pèse le plus",
+"Tes outils actuels",
+"Ce que tu veux garder pour toi"
+]
+},
+{
+"type": "text",
+"kicker": "02 · Les accès",
+"title": "Tu gardes <em>les clés</em>",
+"body": "Ta boîte mail, ton agenda, tes outils : <b>tu vois tout</b>, tu peux tout reprendre, à tout moment.",
+"ill": "inbox"
+},
+{
+"type": "text",
+"kicker": "03 · La confidentialité",
+"title": "Tes infos <em>restent privées</em>",
+"body": "Données clientes, chiffres, dossiers : <span class=\"hl\"><b>discrétion totale</b></span>. C'est la base de mon métier depuis 2019.",
+"ill": "facture"
+},
+{
+"type": "text",
+"kicker": "04 · Le point régulier",
+"title": "Tu <em>valides</em>, je gère",
+"body": "Ton rôle change :",
+"cards": [
+"On fait le point régulièrement",
+"Tu valides ce qui compte",
+"Je m'occupe du reste"
+]
+},
+{
+"type": "cta",
+"title": "Prête à <em>lâcher prise</em> ?",
+"btn": "Commente BRAS DROIT",
+"script": "je t'envoie les détails en privé"
+}
+]
+}

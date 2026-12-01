@@ -1,0 +1,68 @@
+{
+"slides": [
+{
+"type": "cover",
+"kicker": "Mon accompagnement",
+"title": "Ton <em>bras droit</em>, concrètement",
+"ill": "agenda",
+"spark": true
+},
+{
+"type": "text",
+"kicker": "C'est pour toi si…",
+"title": "Tu manques <em>de temps</em>",
+"body": "Pas de clientes, pas d'idées : <b>de temps</b>.",
+"cards": [
+"Ton agenda est plein",
+"Tes soirées partent dans l'admin",
+"Tes projets attendent depuis des mois"
+]
+},
+{
+"type": "text",
+"kicker": "Ce que je prends",
+"title": "Ton <em>quotidien</em>",
+"body": "Chaque mois, je m'occupe de :",
+"cards": [
+"Tes mails, triés et traités",
+"Ton agenda, calé",
+"Tes factures et relances, à l'heure"
+]
+},
+{
+"type": "text",
+"kicker": "Et aussi",
+"title": "Tes <em>projets</em>",
+"body": "Ce que tu repousses depuis trop longtemps :",
+"cards": [
+"Tes réseaux sociaux",
+"Tes outils IA, installés et utilisés",
+"Tes projets, qui avancent enfin"
+]
+},
+{
+"type": "text",
+"kicker": "Comment on démarre",
+"title": "Un appel <em>découverte</em> gratuit",
+"body": "Simple et sans engagement :",
+"steps": [
+"Tu me racontes ta semaine",
+"On liste ce qui te pèse",
+"Je te propose un plan sur mesure"
+]
+},
+{
+"type": "text",
+"kicker": "Tu hésites encore ?",
+"title": "Commence <em>en douceur</em>",
+"body": "Le <b>Setup IA & Organisation</b> : je remets de l'ordre dans tes outils, avant que tu délègues davantage.",
+"ill": "robot"
+},
+{
+"type": "cta",
+"title": "On en <em>parle</em> ?",
+"btn": "Commente BRAS DROIT",
+"script": "je t'envoie les détails en privé"
+}
+]
+}

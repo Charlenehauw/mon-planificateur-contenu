@@ -1,0 +1,77 @@
+{
+"scenes": [
+{
+"dur": 3.6,
+"type": "hook",
+"k": "Il est 23 h 12",
+"T": "Tu réponds<br><em>encore</em><br>à tes mails ?",
+"star": true
+},
+{
+"dur": 5.0,
+"type": "notifs",
+"T": "Ta boîte,<br><em>ce soir</em>",
+"size": "s",
+"notifs": [
+[
+"mail",
+"Nouvelle demande de devis",
+"il y a 2 min"
+],
+[
+"facture",
+"Facture en attente de paiement",
+"à relancer"
+],
+[
+"agenda",
+"Rendez-vous déplacé",
+"demain, 9 h"
+],
+[
+"chat",
+"« Tu as vu mon mail ? »",
+"il y a 1 min"
+]
+]
+},
+{
+"dur": 3.4,
+"type": "big",
+"T": "3 règles pour<br><span class=hl>reprendre la main</span>",
+"size": "m"
+},
+{
+"dur": 4.2,
+"type": "text",
+"k": "Règle 1",
+"T": "2 créneaux<br><em>par jour</em>",
+"size": "m",
+"B": "Le matin et en fin de journée. <b>Le reste du temps, ta boîte est fermée.</b>"
+},
+{
+"dur": 4.2,
+"type": "text",
+"k": "Règle 2",
+"T": "Des <em>modèles</em><br>de réponse",
+"size": "m",
+"B": "Devis, rendez-vous, relance : tu les écris <b>une fois</b>, tu les réutilises <b>toujours</b>."
+},
+{
+"dur": 4.2,
+"type": "text",
+"k": "Règle 3",
+"T": "La règle<br><em>des 2 minutes</em>",
+"size": "m",
+"B": "Moins de 2 minutes ? Tu réponds. Plus long ? <b>Tu planifies.</b>"
+},
+{
+"dur": 5.0,
+"type": "cta",
+"T": "Enregistre<br><em>ce reel</em>",
+"size": "m",
+"btn": "Enregistre",
+"S": "Pas le temps de le mettre en place ?<br>C'est mon métier."
+}
+]
+}

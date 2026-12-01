@@ -1,0 +1,52 @@
+{
+"scenes": [
+{
+"dur": 3.8,
+"type": "hook",
+"k": "Question légitime",
+"T": "Une assistante<br><em>dans ma<br>boîte mail</em> ?",
+"size": "m",
+"S": "Et la confidentialité, alors ?",
+"star": true
+},
+{
+"dur": 5.6,
+"type": "list",
+"k": "Ma méthode",
+"T": "Ce que je fais<br><em>toujours</em>",
+"size": "m",
+"items": [
+"Des accès que tu gardes en main",
+"Rien ne sort de tes outils",
+"Tu sais toujours qui fait quoi"
+]
+},
+{
+"dur": 4.2,
+"type": "big",
+"T": "La discrétion,<br>c'est <span class=hl>la base</span><br>de mon métier",
+"size": "m",
+"S": "depuis 2019"
+},
+{
+"dur": 5.6,
+"type": "list",
+"k": "Et l'IA ?",
+"T": "Pas<br><em>n'importe comment</em>",
+"size": "m",
+"items": [
+"Pas de données sensibles n'importe où",
+"Des outils choisis avec toi",
+"Tu valides avant tout envoi"
+]
+},
+{
+"type": "cta",
+"btn": "Commente BRAS DROIT",
+"S": "je t'envoie les détails en privé",
+"dur": 5.4,
+"T": "Délègue<br><em>l'esprit tranquille</em>",
+"size": "m"
+}
+]
+}

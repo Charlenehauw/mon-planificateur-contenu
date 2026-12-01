@@ -1,0 +1,66 @@
+{
+"scenes": [
+{
+"dur": 3.8,
+"type": "hook",
+"k": "Instituts · praticiennes bien-être",
+"T": "Ton agenda<br>est plein.<br><em>Tes soirées aussi.</em>",
+"size": "m",
+"star": true
+},
+{
+"dur": 5.2,
+"type": "notifs",
+"T": "Pendant<br><em>ton soin</em>",
+"size": "s",
+"notifs": [
+[
+"phone",
+"Appel manqué",
+"il y a 3 min"
+],
+[
+"chat",
+"« Il vous reste un créneau samedi ? »",
+"Messages"
+],
+[
+"cadeau",
+"Demande de carte cadeau",
+"Saint-Valentin"
+],
+[
+"facture",
+"Facture fournisseur à régler",
+"avant vendredi"
+]
+]
+},
+{
+"dur": 3.8,
+"type": "big",
+"T": "Et si quelqu'un<br><span class=hl>gérait tout ça</span><br>pour toi ?",
+"size": "m"
+},
+{
+"dur": 5.4,
+"type": "list",
+"k": "Ce que je prends en main",
+"T": "Pendant que<br><em>tu soignes</em>",
+"size": "m",
+"items": [
+"Messages et prises de RDV",
+"Rappels et confirmations",
+"Factures, relances et réseaux"
+]
+},
+{
+"type": "cta",
+"btn": "Commente BRAS DROIT",
+"S": "je t'envoie les détails en privé",
+"dur": 5.4,
+"T": "Tes soirées,<br><em>c'est pour toi</em>",
+"size": "m"
+}
+]
+}
