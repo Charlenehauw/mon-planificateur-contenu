@@ -10,7 +10,7 @@ Mon business ne coule pas. Il s'adapte à ma vie de famille. Et c'est exactement
 Me revoilà, et j'ai hâte de retrouver tes projets ✨
 
 👇 Dis-moi en commentaire : toi aussi, on t'a déjà sorti ce genre de phrase ?
-📩 Et si tu veux commencer 2027 plus légère, commente BRAS DROIT.
+📤 Envoie-le à une copine entrepreneuse qui a besoin de le lire 💛
 
 🔎 Maman entrepreneuse · reprise après congé maternité · assistante virtuelle · équilibre vie pro vie perso
 
@@ -26,7 +26,7 @@ En vrai ? Un plaid, un thé qui refroidit… et 47 mails traités avant 9h 😅
 Le glamour, c'est surtout ta boîte mail à zéro ✨
 
 👇 Avoue : toi aussi tu bosses en plaid ?
-📩 Envie que quelqu'un s'occupe de ta boîte mail ? Commente BRAS DROIT.
+📤 Envoie-le à une copine entrepreneuse qui a besoin de le lire 💛
 
 🔎 Coulisses assistante virtuelle · télétravail · entrepreneuse · boîte mail à zéro
 
@@ -43,7 +43,7 @@ L'IA est un outil. Pas un bras droit.
 Moi, je fais les deux : l'IA pour aller vite, l'humain pour aller juste 💛
 
 👇 Et toi, tu utilises quoi comme IA au quotidien ?
-📩 Envie d'avoir les deux ? Commente BRAS DROIT.
+📤 Envoie-le à une copine entrepreneuse qui a besoin de le lire 💛
 
 🔎 Assistante virtuelle IA · Claude · ChatGPT · déléguer à une assistante · IA pour entrepreneuse
 
@@ -57,7 +57,7 @@ La phrase la plus dangereuse de l'entrepreneuriat 😂
 La relance, 5 minutes plus tard : 🚙💨
 
 👇 Tag une copine qui reçoit ce genre de message !
-📩 Et si tu veux quelqu'un pour gérer les urgences à ta place, commente BRAS DROIT.
+💬 Je réponds à tous les commentaires 😉
 
 🔎 Humour entrepreneuse · assistante virtuelle · gestion des clients · charge mentale
 
@@ -73,6 +73,6 @@ La réalité ? Un plaid à capuche, un thé qui refroidit, et souvent une main s
 Mais ce qui ne change pas, plaid ou tailleur : ton admin est entre de bonnes mains 💛
 
 👇 Et toi, plutôt team plaid ou team tailleur ?
-📩 Envie de déléguer ? Commente BRAS DROIT et je t'écris en privé.
+📤 Envoie-le à une copine entrepreneuse qui a besoin de le lire 💛
 
 🔎 Assistante virtuelle · coulisses · télétravail maman entrepreneuse · déléguer son administratif

@@ -11,7 +11,7 @@ J'adore l'IA, je l'utilise tous les jours. Elle rédige un mail en 10 secondes. 
 L'IA pour aller vite. L'humain pour aller juste 💛
 
 👇 Et toi, tu utilises quelle IA au quotidien ?
-📩 Envie d'avoir les deux ? Commente BRAS DROIT et je t'écris en privé.
+📤 Envoie-le à une copine entrepreneuse qui a besoin de le lire 💛
 
 🔎 Assistante virtuelle IA · Claude · ChatGPT · IA vs humain · déléguer son administratif
 
@@ -30,7 +30,7 @@ Déléguer à une assistante : les 3 questions qu'on me pose (et mes réponses, 
 → Oui, en toute sécurité. Tu gardes la main sur tout, à tout moment.
 
 👇 Tu as une autre question ? Pose-la en commentaire, je te réponds avec plaisir.
-📩 Ou commente BRAS DROIT pour en parler en privé.
+📤 Envoie-le à une copine entrepreneuse qui a besoin de le lire 💛
 
 🔎 Déléguer à une assistante virtuelle · confidentialité · organisation · entrepreneuse
 
@@ -46,7 +46,7 @@ Ce qu'on dit aux mamans entrepreneuses (et ce que j'ai envie de répondre) 😅
 On en rit, mais on mérite surtout du soutien. Et un peu moins de remarques 😉
 
 👇 Celle qu'on t'a dite le plus ?
-📩 Envie de t'organiser autrement ? Commente BRAS DROIT.
+📤 Envoie-le à une copine entrepreneuse qui a besoin de le lire 💛
 
 🔎 Maman entrepreneuse · charge mentale · concilier enfants et business · télétravail
 
@@ -60,10 +60,8 @@ Ta première semaine avec une assistante : comment ça se passe ? 🗓️
 📥 Jours 3 et 4 : tri de ta boîte mail, réponses types, tableau de suivi partagé, factures et relances remises à jour.
 🤝 Jour 5 : un point ensemble sur la semaine. Et toi, tu as enfin du temps pour ton métier 💛
 
-Il me reste une place Bras Droit pour janvier.
-
 👇 Une question sur le déroulé ? Pose-la en commentaire.
-📩 Commente BRAS DROIT et je t'envoie les détails en privé.
+📤 Envoie-le à une copine entrepreneuse qui a besoin de le lire 💛
 
 🔎 Travailler avec une assistante virtuelle · déléguer son administratif · onboarding · entrepreneuse
 
@@ -78,6 +76,6 @@ Depuis 2019, j'ai appris deux ou trois choses :
 ✨ Je n'ai jamais eu à choisir entre ma vie et mon business. J'ai juste appris à m'organiser 💛
 
 👇 Qu'est-ce que tu aurais aimé savoir avant de te lancer ?
-📩 Envie de déléguer en 2027 ? Commente BRAS DROIT.
+📤 Envoie-le à une copine entrepreneuse qui a besoin de le lire 💛
 
 🔎 Assistante virtuelle depuis 2019 · entrepreneuse · personal branding · liberté

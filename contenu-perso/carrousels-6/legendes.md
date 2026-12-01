@@ -13,7 +13,7 @@ Et le fameux « je m'en occupe ce week-end »… Le week-end passe, la pile rest
 La solution : une routine admin claire, et quelqu'un qui la tient pour toi.
 
 👇 Ton signe n°1, c'est lequel ?
-📩 On éteint le feu ensemble ? Commente BRAS DROIT et je t'écris en privé.
+📤 Envoie-le à une copine entrepreneuse qui a besoin de le lire 💛
 
 🔎 Gestion administrative · entrepreneuse débordée · factures et relances · assistante virtuelle
 
@@ -33,7 +33,7 @@ Ce que je filtre pour mes clientes :
 Toi, tu te concentres. Moi, je gère le reste 💛
 
 👇 Qu'est-ce qui t'interrompt le plus ?
-📩 Envie d'un filtre ? Commente BRAS DROIT.
+📤 Envoie-le à une copine entrepreneuse qui a besoin de le lire 💛
 
 🔎 Charge mentale · concentration · gestion des mails et de l'agenda · assistante virtuelle
 
@@ -50,7 +50,7 @@ Les 3 indispensables :
 La liberté, ça se prépare. Sinon, c'est juste du stress délocalisé 😅
 
 👇 Ton bureau le plus improbable, c'était où ?
-📩 Envie d'un business plus libre ? Commente BRAS DROIT.
+📤 Envoie-le à une copine entrepreneuse qui a besoin de le lire 💛
 
 🔎 Travailler à distance · télétravail · organisation entrepreneuse · liberté
 
@@ -67,7 +67,7 @@ Un appel, ça règle :
 J'utilise l'IA tous les jours. Mais certaines choses se disent mieux de vive voix.
 
 👇 Team appel ou team message ?
-📩 On se parle ? Commente BRAS DROIT et on cale un appel découverte, sans engagement.
+📤 Envoie-le à une copine entrepreneuse qui a besoin de le lire 💛
 
 🔎 Relation client · lien humain · assistante virtuelle · IA et humain
 
@@ -83,7 +83,7 @@ La méthode simple que je propose à mes clientes :
 
 📌 Enregistre ce carrousel pour lundi.
 👇 Tu délèguerais quoi en premier ?
-📩 On fait le tri ensemble ? Commente BRAS DROIT.
+📤 Envoie-le à une copine entrepreneuse qui a besoin de le lire 💛
 
 🔎 Déléguer · par où commencer · assistante virtuelle · organisation entrepreneuse
 
@@ -103,8 +103,8 @@ Comment ça marche ? Un appel découverte, une première semaine pour tout mettr
 
 Ce qui change : du temps, de la clarté, et l'esprit léger 💛
 
-Je garde volontairement peu de clientes pour rester réactive : il me reste 1 place pour janvier.
+Des questions sur le fonctionnement ? Pose-les-moi en commentaire, je te réponds avec plaisir 💛
 
-📩 Commente BRAS DROIT et je t'envoie les détails en privé.
+📤 Envoie-le à une copine entrepreneuse qui a besoin de le lire 💛
 
 🔎 Assistante virtuelle · offre Bras Droit · délégation administrative · entrepreneuse
