@@ -22,18 +22,14 @@ background:radial-gradient(300px 560px at -60px 560px,rgba(255,105,180,.55),tran
 .btn{display:inline-block;padding:36px 64px;border-radius:999px;background:linear-gradient(90deg,#FFE9E3,#FFD3E2);color:#881144;font-weight:600;font-size:44px;box-shadow:0 20px 50px rgba(30,0,10,.4)}
 .sep{width:300px;height:1.5px;margin:0 auto;background:linear-gradient(90deg,transparent,#E6BE95,transparent)}
 .grid{display:grid;grid-template-columns:1fr 1fr;gap:30px}.grid .card{padding:40px 36px}.grid .card h3{font-size:44px;margin-top:14px}.grid .card p{font-size:27px}
+.tl{display:flex;gap:34px;align-items:center;padding:30px 40px}.tl .tag{width:150px;min-width:150px;font-size:26px}.tl h3{font-size:40px}.tl p{font-size:27px;margin-top:6px}
 .sig{position:absolute;bottom:120px;left:0;right:0;text-align:center;font-size:24px;letter-spacing:.3em;color:#E6BE95;opacity:.8}`;
 const sig='<div class="sig">@MON.JARDIN.DE.FOI</div>';
 const Q=[
 `<div class="w c" style="top:520px"><div class="k">Qui je suis</div><div class="sc" style="margin-top:70px">Salam alaykoum 🌷</div>
 <div class="t" style="margin-top:30px">Moi, c'est<br><i>Charlène</i></div><div class="sep" style="margin:60px auto"></div>
 <div class="s">Maman de deux garçons,<br>assistante virtuelle<br>et créatrice de <b>Mon Jardin de Foi</b></div></div>${sig}`,
-`<div class="w" style="top:420px"><div class="k">Mon chemin vers l'islam</div><div class="t" style="margin-top:40px">Une histoire<br><i>de guidance</i></div></div>
-<div class="w" style="top:960px">
-<div class="card row"><div class="tag">Avant</div><div><h3>Une famille chrétienne</h3><p>c'est là que j'ai grandi</p></div></div>
-<div class="card row"><div class="tag">Puis</div><div><h3>Je rencontre mon homme</h3><p>il me parle de l'islam</p></div></div>
-<div class="card row"><div class="tag">Il y a<br>~5 ans</div><div><h3>Je lis le Coran</h3><p>et je me convertis</p></div></div>
-<div class="sc c" style="margin-top:50px">Alhamdulillah 🤍</div></div>`,
+`<div style="position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;padding:0 90px;text-align:center"><div class="k">Mon chemin vers l'islam</div><div class="t" style="margin-top:28px">Mon <i>histoire</i></div><div style="display:flex;flex-direction:column;gap:22px;margin-top:70px;text-align:left"><div class="card tl"><div class="tag">Avant</div><div><h3>Une famille chrétienne</h3><p>c'est là que j'ai grandi</p></div></div><div class="card tl"><div class="tag">18 ans</div><div><h3>En ménage très jeune</h3><p>dès mes 18 ans</p></div></div><div class="card tl"><div class="tag">23 ans</div><div><h3>Je me pose des questions</h3><p>sur la vie, à quoi je sers…</p></div></div><div class="card tl"><div class="tag">24 ans</div><div><h3>Je me sépare</h3><p>et je rencontre mon homme</p></div></div><div class="card tl"><div class="tag">Puis</div><div><h3>Il me parle d'islam</h3><p>lui-même converti et un peu perdu, il me laisse faire mon chemin</p></div></div><div class="card tl"><div class="tag">Enfin</div><div><h3>Je lis le Coran, j'apprends</h3><p>je me convertis, et on se marie</p></div></div></div><div class="sc" style="margin-top:56px">Alhamdulillah 🤍</div></div>`,
 `<div class="w c" style="top:430px"><div class="k">Une invocation exaucée</div><div class="t" style="margin-top:40px">Ramadan<br><i>2021</i></div>
 <div class="s" style="margin-top:70px">J'ai demandé à Allah<br>de m'accorder un enfant.</div>
 <div class="sc" style="margin-top:50px;font-size:62px">Un mois plus tard,<br>j'étais enceinte.</div>
