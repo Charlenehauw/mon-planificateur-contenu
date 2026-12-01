@@ -56,8 +56,8 @@ La liberté, ça se prépare. Sinon, c'est juste du stress délocalisé 😅
 
 ---
 
-## 4 · En 2026, j'appelle encore mes clientes
-En 2026, j'appelle encore mes clientes. Et c'est voulu ☎️
+## 4 · J'appelle encore mes clientes
+J'appelle encore mes clientes. Et c'est voulu ☎️
 
 Un appel, ça règle :
 ✅ un malentendu qui aurait pris 12 mails
@@ -89,8 +89,8 @@ La méthode simple que je propose à mes clientes :
 
 ---
 
-## 6 · Bras Droit : mon accompagnement en 5 slides
-Bras Droit : mon accompagnement en 5 slides 🤝
+## 6 · Bras Droit : mon accompagnement en 7 slides
+Bras Droit : mon accompagnement en 7 slides 🤝
 
 Pour qui ? Pour toi si ton agenda est plein mais que l'admin déborde, si tu as l'impression de tout porter seule, et si tu veux enfin te concentrer sur ton métier (et ta famille).
 
@@ -98,6 +98,8 @@ Ce que je gère :
 📥 mails, agenda, devis, factures, relances
 📱 tes réseaux et tes contenus
 🤖 tes outils et l'IA, sur-mesure
+
+Comment ça marche ? Un appel découverte, une première semaine pour tout mettre en place, puis un point ensemble chaque semaine.
 
 Ce qui change : du temps, de la clarté, et l'esprit léger 💛
 
