@@ -1,19 +1,21 @@
 # Légendes des 6 carrousels (à copier-coller)
 
-## 1 · Ton admin est en feu ? 🔥
-Ton admin est en feu ? 🔥
+## 1 · Ton admin est en feu ? 🔥 (le test)
+Ton admin est en feu ? Fais le test 🔥
 
-3 signes qui ne trompent pas :
-🧾 tes factures partent en retard… ou pas du tout
-📥 ta boîte mail dépasse les 100 non lus
-📅 tu découvres tes rendez-vous le matin même
+4 signes, 30 secondes :
+☐ tes factures partent en retard… ou pas du tout
+☐ ta boîte mail dépasse les 100 non lus
+☐ tu découvres tes rendez-vous le matin même
+☐ tu fais ton admin le soir… ou le week-end
 
-Et le fameux « je m'en occupe ce week-end »… Le week-end passe, la pile reste 😅
+2 cases ou plus ? Ton admin a besoin d'une routine (et peut-être d'un coup de main) :
+🗓️ 1 créneau admin fixe par semaine
+🔁 des relances automatiques
+📥 la boîte mail triée chaque matin
 
-La solution : une routine admin claire, et quelqu'un qui la tient pour toi.
-
-👇 Ton signe n°1, c'est lequel ?
-📤 Envoie-le à une copine entrepreneuse qui a besoin de le lire 💛
+👇 Alors, tu as coché combien de cases ? Réponds avec ton chiffre en commentaire, je te lis !
+📤 Envoie-le à une copine entrepreneuse qui a besoin de faire le test 💛
 
 🔎 Gestion administrative · entrepreneuse débordée · factures et relances · assistante virtuelle
 
@@ -59,14 +61,15 @@ La liberté, ça se prépare. Sinon, c'est juste du stress délocalisé 😅
 ## 4 · J'appelle encore mes clientes
 J'appelle encore mes clientes. Et c'est voulu ☎️
 
-Un appel, ça règle :
-✅ un malentendu qui aurait pris 12 mails
-✅ les priorités de la semaine, en 10 minutes
-✅ la confiance, tout simplement
+Par message : « Tu peux décaler ? » « Lundi ? » « Plutôt mardi » « Matin ou aprem ? »… 8 messages, 2 jours.
+Par téléphone : « Mardi 15h ? » « Parfait. » 2 minutes ✅
 
-J'utilise l'IA tous les jours. Mais certaines choses se disent mieux de vive voix.
+Un appel, ça règle un malentendu, les priorités de la semaine… et ça crée la confiance.
+J'utilise l'IA tous les jours. Mais ce qui compte se dit de vive voix.
 
-👇 Team appel ou team message ?
+Ma règle : le quotidien par message, ce qui compte par téléphone 📞
+
+👇 Et toi, team appel ou team message ? Vote en commentaire !
 📤 Envoie-le à une copine entrepreneuse qui a besoin de le lire 💛
 
 🔎 Relation client · lien humain · assistante virtuelle · IA et humain
