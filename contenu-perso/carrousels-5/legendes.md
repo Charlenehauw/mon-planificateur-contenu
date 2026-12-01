@@ -17,19 +17,22 @@ L'IA pour aller vite. L'humain pour aller juste 💛
 
 ---
 
-## 2 · Ce que disent mes clientes vs ce que ça veut dire
-Ce que disent mes clientes vs ce que ça veut dire 😂 (je vous aime, hein 💛)
+## 2 · Déléguer à une assistante : les 3 questions qu'on me pose
+Déléguer à une assistante : les 3 questions qu'on me pose (et mes réponses, en toute transparence) 💬
 
-« Petite question rapide » = 45 minutes de visio
-« C'est pas urgent » = pour hier, idéalement
-« Je t'envoie ça ce soir » = jeudi prochain, si tout va bien
+« Et si je perds le contrôle ? »
+→ Tu valides, je m'occupe du reste. Un point chaque semaine, un suivi partagé, zéro surprise.
 
-Et honnêtement ? On est toutes un peu comme ça 😏
+« Briefer, ça va me prendre plus de temps ! »
+→ 1 heure au départ, des heures gagnées ensuite. Je documente tout pour que tu n'expliques jamais deux fois.
 
-👇 C'est quoi la phrase que tu entends (ou que tu dis) le plus ?
-📩 Envie qu'on gère tout ça ensemble ? Commente BRAS DROIT.
+« Tu auras accès à mes outils ? »
+→ Oui, en toute sécurité. Tu gardes la main sur tout, à tout moment.
 
-🔎 Humour entrepreneuse · assistante virtuelle · relation client · charge mentale
+👇 Tu as une autre question ? Pose-la en commentaire, je te réponds avec plaisir.
+📩 Ou commente BRAS DROIT pour en parler en privé.
+
+🔎 Déléguer à une assistante virtuelle · confidentialité · organisation · entrepreneuse
 
 ---
 
@@ -49,22 +52,20 @@ On en rit, mais on mérite surtout du soutien. Et un peu moins de remarques 😉
 
 ---
 
-## 4 · Ma to-do du lundi : prévu vs réalité
-Ma to-do du lundi : prévu vs réalité 😅
+## 4 · Ta première semaine avec une assistante
+Ta première semaine avec une assistante : comment ça se passe ? 🗓️
 
-PRÉVU : sport à 7h, boîte mail à zéro, 3 posts écrits, la compta.
-RÉALITÉ : café réchauffé 3 fois, 1 mail envoyé (le mauvais), une lessive, 20 minutes à chercher la tétine.
+Étape par étape, sans jargon :
+📞 Jours 1 et 2 : un appel pour comprendre ton activité, tes priorités et ce qui te pèse, puis la mise en place des accès, sécurisés et confidentiels.
+📥 Jours 3 et 4 : tri de ta boîte mail, réponses types, tableau de suivi partagé, factures et relances remises à jour.
+🤝 Jour 5 : un point ensemble sur la semaine. Et toi, tu as enfin du temps pour ton métier 💛
 
-Le vrai problème, ce n'est pas le lundi. C'est la liste.
-Ce qui m'a sauvée :
-🎯 3 priorités maximum
-🔒 des créneaux bloqués, protégés comme un rendez-vous client
-🤝 déléguer ce qui me vole du temps et de l'énergie
+Il me reste une place Bras Droit pour janvier.
 
-👇 Ton lundi, c'est plutôt « prévu » ou « réalité » ?
-📩 Envie d'un lundi plus léger ? Commente BRAS DROIT.
+👇 Une question sur le déroulé ? Pose-la en commentaire.
+📩 Commente BRAS DROIT et je t'envoie les détails en privé.
 
-🔎 Organisation entrepreneuse · to-do list · gestion du temps · maman entrepreneuse
+🔎 Travailler avec une assistante virtuelle · déléguer son administratif · onboarding · entrepreneuse
 
 ---
 
