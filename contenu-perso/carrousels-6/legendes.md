@@ -58,21 +58,25 @@ La liberté, ça se prépare. Sinon, c'est juste du stress délocalisé 😅
 
 ---
 
-## 4 · J'appelle encore mes clientes
-J'appelle encore mes clientes. Et c'est voulu ☎️
+## 4 · Mes outils gratuits (et le sur-mesure)
+J'ai créé des outils pour te simplifier la vie 🛠️
 
-Par message : « Tu peux décaler ? » « Lundi ? » « Plutôt mardi » « Matin ou aprem ? »… 8 messages, 2 jours.
-Par téléphone : « Mardi 15h ? » « Parfait. » 2 minutes ✅
+5 outils gratuits, sans abonnement et sans prise de tête :
+📅 Ma semaine organisée : tes 3 priorités, tes non-négociables protégés, et un planning proposé par l'IA
+💶 Mon tarif juste : pour fixer un tarif qui couvre tes charges… et ta vie
+📊 Mon tableau de bord liberté : pour suivre ton activité d'un coup d'œil
+🗓️ Mon plan 30 jours : un mois d'actions, étape par étape
+💡 Mes idées de contenu : fini la page blanche
 
-Un appel, ça règle un malentendu, les priorités de la semaine… et ça crée la confiance.
-J'utilise l'IA tous les jours. Mais ce qui compte se dit de vive voix.
+Et quand tu veux aller plus loin, je crée un outil sur mesure pour ton activité (avec un audit, 10 prompts adaptés à ton métier et une prise en main ensemble).
 
-Ma règle : le quotidien par message, ce qui compte par téléphone 📞
+Je les ai créés pour que tu puisses avancer, même sans moi 💛
 
-👇 Et toi, team appel ou team message ? Vote en commentaire !
-📤 Envoie-le à une copine entrepreneuse qui a besoin de le lire 💛
+👇 Lequel tu testes en premier ? Réponds avec son numéro en commentaire !
+👆 Les outils gratuits sont dans le lien en bio.
+📤 Envoie-le à une copine entrepreneuse qui en a besoin 💛
 
-🔎 Relation client · lien humain · assistante virtuelle · IA et humain
+🔎 Outils gratuits entrepreneuse · organisation · tarif freelance · idées de contenu · assistante virtuelle IA
 
 ---
 
