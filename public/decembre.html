@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mon planning de décembre</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;700;800&family=Fraunces:ital,opsz,wght@1,9..144,400;1,9..144,500&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday, warm and motivating: a month-long challenge for a nomad mum
+   IDEA a December challenge card deck, like the advent calendar on the fridge: one card per day to open, edit and tick
+   PICTURE the sun of progress (validated contents) over a red winter-sunset field, with the mix of themes as a band
+   COLOUR Christmas red field #c8102e, night ground #170f10, gold #ffc83d sun, pillar hues rose, orange, ivory, mustard, olive
+   TYPE Lexend 800 for titles and UI, Fraunces italic for hooks (the elegant touch)
+   LAYOUT red hero with title + sun, then dark band: week tabs, pillar chips, day cards; toolbox tabs at the end. Stacks on phone */
+:root{color-scheme:dark;--red:#c8102e;--red2:#9e0b23;--bg:#170f10;--card:#221617;--card2:#2c1c1d;--ink:#fbefe9;--mute:#c9b3ad;--line:#4a2e2f;--gold:#ffc83d;--p1:#e0457b;--p2:#ff7a1a;--p3:#f4e1d2;--p4:#e2b100;--p5:#8f9a3c}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 Lexend,system-ui,sans-serif;overflow-x:clip}
+button,input,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.wrap{max-width:1100px;margin:0 auto;padding-inline:max(16px,4vw)}
+.hero{background:radial-gradient(120% 90% at 85% 30%,#e0213f 0,var(--red) 45%,var(--red2) 100%);padding-block:clamp(28px,5vw,56px)}
+.hgrid{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px;align-items:center}
+h1{font-weight:800;font-size:clamp(34px,6vw,52px);line-height:1.05;letter-spacing:-.02em;margin:0 0 14px;text-wrap:balance}
+.lead{font-size:17px;max-width:34em;margin:0 0 22px;color:#ffe9ea}
+.sun{width:clamp(150px,22vw,200px);aspect-ratio:1;position:relative}
+.sun svg{width:100%;height:100%}
+.sun .n{position:absolute;inset:0;display:grid;place-content:center;text-align:center;color:#5a0b16}
+.sun b{font-size:clamp(24px,3.4vw,32px);font-weight:800;line-height:1}
+.sun small{font-size:13px}
+.mix{display:flex;height:16px;border-radius:9px;overflow:hidden;max-width:420px;margin-bottom:12px;background:#0003}
+.mix i{display:block;height:100%}
+.legend{list-style:none;margin:0;padding:0;display:grid;gap:4px}
+.legend li{display:flex;gap:8px;align-items:center;font-size:15px}
+.dot{width:12px;height:12px;border-radius:50%;flex:none;border:1px solid #0004}
+.who{margin-top:18px;font-size:14px;color:#ffd9dc}
+.band{padding-block:24px 48px}
+.tabs{display:flex;gap:10px;overflow-x:auto;padding:4px 2px 10px;scroll-snap-type:x proximity}
+.tab{flex:none;border:2px solid var(--red);background:transparent;border-radius:999px;padding:10px 20px;min-height:48px;white-space:nowrap;scroll-snap-align:start}
+.tab b{font-weight:800;margin-right:6px}
+.tab[aria-pressed=true]{background:var(--red);border-color:var(--red)}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:6px 2px 14px}
+.chip{flex:none;display:flex;gap:8px;align-items:center;border:0;background:var(--card2);border-radius:999px;padding:10px 16px;min-height:44px;white-space:nowrap;font-size:15px}
+.chip[aria-pressed=true]{background:var(--ink);color:#2a1415}
+.cap{color:var(--mute);margin:4px 0 16px;font-size:15px}
+.cap b{color:var(--ink)}
+.cards{display:grid;gap:14px}
+.day{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--red);border-radius:18px;overflow:hidden}
+.day.done{border-left-color:var(--p5);opacity:.85}
+.day.today{box-shadow:0 0 0 2px var(--gold)}
+.dh{width:100%;text-align:left;background:none;border:0;padding:18px 20px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 12px}
+.dd{font-weight:700;font-size:15px}
+.pill{font-size:13px;background:var(--card2);border-radius:999px;padding:4px 12px;white-space:nowrap;align-self:start}
+.pill.ok{background:#3d4418;color:#e5edb1}
+.pill.go{background:#5a2a0c;color:#ffd2ae}
+.dt{grid-column:1/-1;font-weight:800;font-size:clamp(20px,3vw,24px);line-height:1.2;letter-spacing:-.01em}
+.dq{grid-column:1/-1;font-family:Fraunces,Georgia,serif;font-style:italic;color:var(--mute);font-size:17px}
+.prog{grid-column:1/-1;display:flex;gap:6px;align-items:center;font-size:13px;color:var(--mute)}
+.prog i{width:22px;height:6px;border-radius:3px;background:var(--line)}
+.prog i.on{background:var(--gold)}
+.db{padding:0 20px 20px;display:none}
+.day.open .db{display:block}
+.box{background:var(--card2);border-radius:14px;padding:14px 16px;margin-top:12px}
+.box h4{margin:0 0 8px;font-size:15px}
+.slot{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:4px 14px;padding:16px 0;border-top:1px solid var(--line)}
+.slot:first-child{border-top:0}
+.time{font-weight:800;font-size:22px;line-height:1.1;white-space:nowrap;color:var(--gold)}
+.time small{display:block;white-space:normal;font-size:13px;font-weight:500;color:var(--mute)}
+.tag{display:inline-flex;gap:6px;align-items:center;font-size:13px;color:var(--mute);margin-bottom:4px}
+.hook{font-family:Fraunces,Georgia,serif;font-style:italic;font-size:19px;line-height:1.3;margin:0 0 8px}
+.three{display:grid;gap:4px;margin:0 0 8px;padding:0;list-style:none}
+.three li{background:#0000002e;border-radius:8px;padding:6px 10px;font-size:15px}
+.three li span{color:var(--gold);font-weight:700;margin-right:6px;font-size:13px}
+.plan{font-size:14px;color:var(--mute);margin:0 0 10px}
+[contenteditable=true]{outline:1px dashed var(--gold);border-radius:6px}
+.row{display:flex;flex-wrap:wrap;gap:8px}
+.btn{border:1px solid var(--line);background:var(--card);border-radius:999px;padding:9px 14px;min-height:44px;font-size:14px}
+.btn.main{background:var(--red);border-color:var(--red);font-weight:700}
+.btn.main.on{background:#3d4418;border-color:#3d4418;color:#e5edb1}
+.chk{display:flex;gap:10px;align-items:flex-start;padding:6px 0;font-size:15px;cursor:pointer}
+.chk input{width:22px;height:22px;margin:1px 0 0;accent-color:var(--gold);flex:none}
+.in{width:100%;background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:10px 12px;font-size:16px}
+textarea.in{min-height:70px;resize:vertical}
+.trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.trio label{font-size:13px;color:var(--mute)}
+.note{font-size:13px;color:var(--mute);margin:8px 0 0}
+.tools{border-top:1px solid var(--line);padding-block:32px 60px}
+h2{font-weight:800;font-size:clamp(26px,4vw,36px);letter-spacing:-.02em;line-height:1.1;margin:0 0 14px}
+.panel{display:none}
+.panel.on{display:block}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px}
+.list{margin:0;padding-left:18px}
+.list li{padding:3px 0}
+pre{white-space:pre-wrap;background:var(--card2);border-radius:14px;padding:16px;font:14px/1.5 ui-monospace,Menlo,monospace;overflow-x:auto;margin:0 0 10px}
+.toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:var(--ink);color:#2a1415;padding:10px 18px;border-radius:999px;font-weight:700;opacity:0;transition:opacity .2s;pointer-events:none;z-index:9}
+.toast.on{opacity:1}
+.sync{font-size:13px;color:#ffd9dc}
+@media(prefers-reduced-motion:no-preference){.rays{transform-origin:50% 50%;animation:turn 60s linear infinite}@keyframes turn{to{transform:rotate(360deg)}}}
+@media(max-width:600px){.hgrid{grid-template-columns:minmax(0,1fr) 128px;align-items:start}.sun{width:128px}.slot{grid-template-columns:minmax(0,1fr)}.trio{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<header class="hero">
+ <div class="wrap hgrid">
+  <div>
+   <h1>Mon planning de décembre</h1>
+   <p class="lead">4 contenus par jour sur TikTok et Instagram, du 1er au 31 décembre, pour les mamans qui rêvent de travailler de partout. Touche une fiche pour la lire, la modifier ou la valider.</p>
+   <div class="mix" id="mix"></div>
+   <ul class="legend" id="legend"></ul>
+  </div>
+  <div class="sun" aria-live="polite">
+   <svg viewBox="0 0 200 200" aria-hidden="true"><g class="rays" id="rays"></g><circle cx="100" cy="100" r="58" fill="#ffd34d"/><circle cx="100" cy="100" r="58" fill="none" stroke="#fff3" stroke-width="10" id="ringbg"/><circle cx="100" cy="100" r="58" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" id="ring" transform="rotate(-90 100 100)"/></svg>
+   <div class="n"><b id="cnt">0/0</b><small>validés</small></div>
+  </div>
+ </div>
+ <div class="wrap"><p class="who sync" id="sync">Tes coches sont gardées sur cet appareil.</p></div>
+</header>
+
+<main class="band">
+ <div class="wrap">
+  <div class="tabs" id="weeks" role="group" aria-label="Semaines"></div>
+  <div class="chips" id="chips" role="group" aria-label="Filtrer par thème"></div>
+  <p class="cap" id="cap"></p>
+  <div class="cards" id="cards"></div>
+ </div>
+</main>
+
+<section class="tools">
+ <div class="wrap">
+  <h2>Ma boîte à outils</h2>
+  <div class="tabs" id="ttabs" role="group" aria-label="Outils"></div>
+
+  <div class="panel" id="p-profil">
+   <div class="cols">
+    <div class="box"><h4>Mon identité</h4>
+     <label class="note" for="f-mot">Mon mot à commenter</label><input class="in" id="f-mot" data-f="mot">
+     <label class="note" for="f-ig">Mon compte Instagram</label><input class="in" id="f-ig" data-f="ig" placeholder="@ton.compte">
+     <label class="note" for="f-offre">Mon offre en deux phrases</label><textarea class="in" id="f-offre" data-f="offre"></textarea>
+     <p class="note">« NOMADE » est un exemple de mot : mets le tien, il se met à jour dans toutes les fiches et les légendes.</p>
+    </div>
+    <div class="box"><h4>Ma DA</h4>
+     <label class="note" for="f-piece">Ma pièce signature</label><input class="in" id="f-piece" data-f="piece">
+     <label class="note" for="f-filtre">Mon filtre et son intensité</label><input class="in" id="f-filtre" data-f="filtre" placeholder="ex. filtre chaud, 40 %">
+     <label class="note" for="f-police">Ma police et ma couleur de texte</label><input class="in" id="f-police" data-f="police" placeholder="ex. police classique, blanc, centrée en bas">
+     <label class="note" for="f-debut">Mon début et ma fin habituels</label><input class="in" id="f-debut" data-f="debut" placeholder="ex. le coffre qui s'ouvre / le mug qu'on repose">
+    </div>
+    <div class="box"><h4>Ma cible : la maman digitale nomade</h4>
+     <ul class="list"><li>Maman, 28 à 40 ans, qui rêve de travailler depuis n'importe où (van, voyage, maison au soleil).</li><li>Elle scrolle des vies de nomades le soir et se dit « pas pour moi ».</li><li>Ce qui la bloque : le temps, les enfants, la peur de se lancer, « je ne sais pas par où commencer ».</li><li>Ce qu'elle veut voir : du vrai quotidien, pas des leçons. Toi, ton Land, ton ordi, Imran, le Var.</li></ul>
+    </div>
+   </div>
+  </div>
+
+  <div class="panel" id="p-da">
+   <div class="cols">
+    <div class="box"><h4>Contrôle de 30 secondes avant de publier</h4><div id="dachk"></div><button class="btn" id="dareset">Décocher pour la prochaine vidéo</button></div>
+    <div class="box"><h4>Tes 12 plans de décembre, version nomade</h4><ol class="list" id="plans12"></ol><p class="note">Avant de tourner : objectif essuyé, téléphone vertical et posé, lumière naturelle, fond rangé, pièce signature sur toi.</p></div>
+    <div class="box"><h4>L'usine à contenus</h4><ul class="list"><li>2 tournages de 30 min : mardi et samedi, 8 plans de 6 s chacun.</li><li>1 plan sert 2 à 3 fois, avec un autre son et un autre texte.</li><li>Monter les 4 vidéos d'un coup le matin : 5 min chacune.</li><li>Programmer aux 4 créneaux, ou 4 alarmes sur le téléphone.</li><li>15 min d'engagement après chaque série : répondre à tout, commenter 5 à 10 comptes de ta cible.</li><li>Jour sans énergie : 1 des 4 contenus devient un carrousel de 2 ou 3 slides.</li></ul></div>
+   </div>
+  </div>
+
+  <div class="panel" id="p-acc"><div class="cols" id="accs"></div></div>
+
+  <div class="panel" id="p-leg">
+   <div class="cols">
+    <div><h4>Modèle TikTok</h4><pre id="legtt"></pre><button class="btn" data-copy="legtt">Copier</button></div>
+    <div><h4>Modèle Instagram</h4><pre id="legig"></pre><button class="btn" data-copy="legig">Copier</button></div>
+   </div>
+  </div>
+
+  <div class="panel" id="p-prompt">
+   <p class="cap">Ton prompt de coach, déjà rempli avec ton profil. Colle-le dans Claude, garde ce qui te ressemble.</p>
+   <pre id="prompt"></pre><button class="btn main" data-copy="prompt">Copier le prompt</button>
+  </div>
+ </div>
+</section>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+{
+/* ---------- données ---------- */
+const PIL={
+ maman:{n:"Maman nomade au quotidien",c:"var(--p1)"},
+ route:{n:"Notre vie en 4x4",c:"var(--p2)"},
+ bureau:{n:"Mon bureau sur la route",c:"var(--p3)"},
+ public:{n:"Je construis en public",c:"var(--p4)"},
+ declic:{n:"Liberté et déclics",c:"var(--p5)"}
+};
+const TYPES={vdm:["VDM de maman","maman"],story:["Storytelling","declic"],broll:["B-roll du quotidien","bureau"],obj:["Objection","declic"],vente:["Vente douce","public"],preuve:["Preuve","public"],miroir:["Miroir","declic"],carrou:["Carrousel d'appel","public"]};
+const ROUTE_WORDS=/Land|4x4|route|camping|piste|mer|coffre|Var|soleil/i;
+const WEEKS=[
+ {n:"S1",d:"1-6 déc",from:1,to:6,t:"Le live et les invitations",cap:"des conversations"},
+ {n:"S2",d:"7-13 déc",from:7,to:13,t:"Ma DA et mes accroches de Noël",cap:"être reconnaissable en 2 secondes"},
+ {n:"S3",d:"14-20 déc",from:14,to:20,t:"Les contenus qui font confiance",cap:"ouvrir des conversations"},
+ {n:"S4",d:"21-27 déc",from:21,to:27,t:"Noël en douceur",cap:"tenir sans s'épuiser"},
+ {n:"S5",d:"28-31 déc",from:28,to:31,t:"Bilan et 2027",cap:"arriver en janvier avec de l'élan"}
+];
+const SLOTS=[["7 h","visibilité"],["11 h 30","storytelling"],["18 h","fin de journée"],["22 h","vente douce ou preuve"]];
+/* type|accroche|temps 1|temps 2|temps 3|plan */
+const D={
+1:["Le jour 1 du défi","broll|Mon bureau du jour : le coffre du Land|7 h 02.|Le café chauffe sur le réchaud.|L'ordi est déjà ouvert.|Coffre du 4x4 ouvert, ton mug qui fume","story|Le matin où j'ai dit oui au camping-car|Un camping-car, un petit garçon.|Et moi qui me demandais si c'était raisonnable.|Et toi, c'était quoi ton oui ?|3 plans : les clés, la route par le pare-brise, le carnet ouvert","vdm|Le calendrier de l'Avent en retard|18 h 10.|Imran a déjà ouvert trois cases.|On est le 1er.|Petites mains sur le calendrier de l'Avent","vente|Je fais un live cette semaine|Travailler de partout ?|Je te montre comment je m'organise, en vrai.|Commente {mot} pour le lien du live.|Mains sur le clavier, lumière de la fenêtre"],
+2:["Coulisses avant le live","vdm|6 h 12, il est déjà debout|6 h 12.|Il est déjà debout.|Et le café est encore froid.|Mug sur la table, petits pieds qui passent","story|Le jour où le réseau a lâché en plein appel|Un parking, une seule barre de réseau.|Une cliente au téléphone, et moi qui souris.|Ton pire moment connexion ?|Téléphone levé vers le ciel, écran, paysage","broll|Coulisses : je prépare mon live|17 h 50.|Le carnet, le café, la liste.|Bientôt, je vous montre tout.|Carnet ouvert, stylo, mug","preuve|Ce qu'on m'a demandé cette semaine|« Tu travailles vraiment depuis un camion ? »|Oui. Et je te montre comment en live.|Commente {mot}.|Capture d'une vraie question reçue (nom flouté)"],
+3:["Jour de live","vdm|Le sapin n'est toujours pas monté|3 décembre.|Le sapin est encore dans le carton.|Mais le live est prêt.|Carton du sapin dans un coin","story|Ce que je n'osais pas dire|Je rêvais de partir.|Mais je n'osais pas le dire à voix haute.|Ce soir, je vous raconte.|Fenêtre, lumière du matin, toi de dos","broll|Jour de live : la vraie version|17 h 45.|Le goûter, les devoirs, le micro.|Dans 2 heures, je suis en live.|Goûter sur la table, ordi ouvert à côté","miroir|Toi aussi tu rêves de partir ?|Tu regardes les vans sur Insta.|Tu te dis « un jour ».|Commente {mot}, on en parle.|Paysage par la fenêtre, carnet"],
+4:["Ce que j'ai appris","broll|Ce que j'ai appris hier soir|7 h.|Je relis mes notes du live.|Une phrase revient : commencer petit.|Carnet ouvert, mug","story|Mon premier message reçu|Un soir, sur une aire de camping-car.|Une notification : ma première demande.|La tienne, c'était quand ?|Téléphone posé, lumière du soir","vdm|Le goûter de classe, déjà|18 h.|« Maman, demain c'est le goûter de Noël. »|Il est 18 h.|Moule à gâteau sur le plan de travail","vente|Voilà comment je m'organise|Mes missions tiennent dans un ordi.|Et l'ordi tient dans le coffre.|Commente {mot} si tu veux savoir comment.|Ordi dans le coffre du Land, plaid"],
+5:["Preuve après le live","vdm|Samedi, 7 h, déjà en route|7 h.|Le Land est chargé.|Il manque juste le café.|Coffre chargé, thermos","story|Le jour où j'ai failli arrêter|Trop de fatigue, pas assez de retours.|J'ai fermé l'ordi une semaine.|Puis je l'ai rouvert. Et toi ?|3 plans : ordi qui se ferme, balade, ordi qui s'ouvre","broll|Week-end en 4x4, ordi dans le sac|18 h.|La couverture, le ciel, le thermos.|L'ordi reste dans le sac.|Ciel du soir, lampe, plaid","preuve|Vos messages après le live|Vos messages après le live.|Je les lis un par un.|Commente {mot} pour le replay.|Captures de vrais messages reçus (noms floutés)"],
+6:["Bilan de la semaine 1"],
+7:["Je pose ma DA","vdm|Lundi, 6 h 40, maison réveillée|6 h 40.|L'ordi est allumé.|Toute la maison aussi.|Mug signature, ordi, fenêtre","story|Mon année en six secondes|Une année sur la route.|Puis une maison dans le Var.|Et toujours le même ordi.|5 plans d'une seconde : route, camping-car, cartons, maison, ordi","broll|Mon coin de travail, version décembre|18 h 15.|La guirlande, le mug, la liste.|Mon bureau tient sur 1 m².|Ton coin habituel avec guirlande, pièce signature visible","obj|« Je n'ai pas le temps. »|« Je n'ai pas le temps. »|Moi aussi j'ai un enfant et des clientes.|Je commence par 30 minutes. Commente {mot}.|Téléphone posé, mains sur le clavier"],
+8:["Tournage et premières accroches de Noël","broll|Le Var en décembre, mon bureau|7 h 30.|Soleil sur la terrasse.|Le pull, le mug, l'ordi.|Terrasse ou fenêtre, lumière du matin","story|6 h 45, une machine qui tourne|6 h 45, une machine qui tourne.|Et l'envie de changer quelque chose.|C'est là que tout a commencé.|Machine à laver, mug, carnet","vdm|La liste de Noël a doublé|18 h 30.|La liste de Noël a doublé.|Le budget, non.|Liste manuscrite sur la table","vente|Mon offre en deux phrases|Travailler de partout,|ça s'apprend, pas à pas.|Commente {mot}.|B-roll du quotidien, ton offre complète en légende"],
+9:["Ma pièce signature","vdm|Les biscuits ont encore disparu|16 h 30.|Une plaque de biscuits sort du four.|16 h 34 : plus rien.|Plaque vide, miettes","story|Le dernier matin dans le camping-car|Les clés sur la table.|Une année entière dans un sac.|Ce qu'on garde de la route ?|Clés, sac, regard par la fenêtre","broll|Ma pièce signature, toujours là|18 h.|Même mug, même coin.|Autre jour, même envie.|Ta pièce signature en gros plan","preuve|Le message reçu ce matin|Le message reçu ce matin.|Je ne m'y attendais pas.|Commente {mot}.|Capture d'un vrai message (nom flouté ou accord demandé)"],
+10:["Noël chez nous","vdm|22 h, j'emballe encore des cadeaux|22 h.|J'emballe encore des cadeaux.|Le scotch a disparu.|Papier cadeau, mains, scotch","story|Ce que la route m'a appris sur le travail|Un an sans bureau fixe.|J'ai appris à travailler n'importe où.|Et toi, ton bureau idéal ?|3 plans : table pliante, aire, coffre","broll|Le papier cadeau est partout|18 h 20.|Le papier cadeau est partout.|Même sur le clavier.|Papier cadeau sur le bureau","miroir|Tu travailles pendant la sieste ?|Tu ouvres l'ordi dès que la maison dort.|Tu le refermes au premier bruit.|Commente {mot}, je te comprends.|Ordi qui s'ouvre doucement"],
+11:["Pourquoi je fais ça","broll|Vendredi, bureau nomade|7 h 10.|Le coffre du Land, le plaid.|Une heure avant l'école.|Coffre ouvert, plaid, ordi","story|Pourquoi je suis devenue assistante virtuelle|Je voulais du temps avec mon fils.|Et un travail qui voyage avec nous.|Et toi, tu voudrais quoi ?|Imran de dos, ordi, route","vdm|Jour de rhume à la maison|8 h.|Rhume, plaid, dessin animé.|Et la réunion à 9 h.|Plaid, mouchoirs, ordi","vente|Je commence petit, mais je commence|Pas besoin de tout quitter demain.|On commence par une mission, depuis chez soi.|Commente {mot}.|Mains sur le clavier, ton offre en légende"],
+12:["Tournage du samedi","vdm|Samedi, le sapin enfin monté|10 h.|Le sapin est enfin monté.|Il manque déjà trois boules.|Sapin, enfant de dos","story|Ce que je n'osais pas dire à ma famille|« Et ton vrai travail ? »|J'ai mis du temps à répondre : c'est celui-là.|On te l'a déjà dit ?|Table de famille floue, mug, carnet","broll|Balade du samedi en 4x4|17 h.|Piste, pins, lumière dorée.|Le week-end, l'ordi dort.|Piste par le pare-brise","preuve|Tu as commenté {mot} ?|Tu as commenté {mot} ?|Je t'ai répondu en message.|Regarde tes demandes de messages.|Téléphone posé, notifications floutées"],
+13:["Bilan de la semaine 2"],
+14:["Ma scène de l'année","vdm|Lundi, l'école, puis l'ordi|8 h 35.|Le cartable est parti.|J'ai 3 heures, pas une de plus.|Cartable, porte, ordi","story|Mon année en quelques scènes|Une route, un camion, un enfant qui grandit.|Une maison, un ordi, des clientes.|Ton année, en un mot ?|5 plans rapides de ton année","broll|Fin de journée, version vraie|18 h.|Le bain coule.|Un dernier mail, et je ferme.|Bain qui coule, ordi qui se ferme","obj|« Je ne sais pas filmer. »|« Je ne sais pas filmer. »|Moi non plus : un téléphone posé, 6 secondes.|Commente {mot}, je te montre.|Téléphone posé contre le mug"],
+15:["Ma journée en vrai","broll|Ma journée en quatre vidéos|7 h.|Première vidéo de la journée.|Trois autres arrivent.|Mains sur le téléphone, mug","story|Ma première facture|Une petite somme.|Une grande fierté.|Tu te souviens de ta première ?|Ordi, carnet, sourire hors champ","vdm|La boîte aux lettres déborde|18 h.|Pubs de jouets, factures, colis.|Rien pour moi.|Boîte aux lettres","vente|Ce que je propose, en vrai|Tu rêves de travailler de partout ?|Je te montre par où commencer.|Commente {mot}.|Mains sur le clavier, ton offre en légende"],
+16:["Je montre mes coulisses","vdm|Le gâteau du goûter de classe|7 h 50.|Le gâteau a un trou au milieu.|On dira que c'est voulu.|Gâteau dans sa boîte","story|Le message qui m'a fait douter|Un message, une phrase qui pique.|Je l'ai gardé longtemps en tête.|Puis j'ai continué.|Téléphone face cachée, route","broll|Mon carnet de missions|18 h.|Chaque cliente, une couleur.|Tout tient dans ce carnet.|Carnet ouvert, surligneurs","preuve|Ce qu'on m'a écrit hier|Ce qu'on m'a écrit hier.|J'ai relu deux fois.|Commente {mot}.|Vraie capture, nom flouté"],
+17:["Le miroir","vdm|Le calendrier de l'Avent, jour 17|7 h.|Case 17 : un chocolat.|Case 18 : déjà mangée.|Calendrier de l'Avent","story|Ce que la vie en camping-car m'a appris|Peu d'affaires, peu de place.|Et pourtant, rien ne manquait.|Toi, tu garderais quoi ?|Placard du camping-car, sac","broll|Le soleil d'hiver dans le Var|17 h.|Coucher de soleil à 17 h.|Ordi fermé, on sort.|Ciel, enfant de dos","miroir|Toi, le soir, sur ton canapé|Tu scrolles des vies de nomades.|Tu te dis « pas pour moi ».|Commente {mot}. Si, peut-être.|Canapé, téléphone, plaid"],
+18:["Mon offre en deux phrases","broll|Voilà comment je m'organise|7 h.|Une liste, trois priorités.|Le reste attend.|Carnet, mug","story|Ma première vidéo de 2026|Tremblante, en janvier.|Peu de vues.|J'ai continué quand même.|Écran de ta première vidéo, puis aujourd'hui","vdm|Dernier jour d'école avant les vacances|16 h 30.|Le cartable déborde de dessins.|Et de paillettes. Partout.|Cartable, paillettes","vente|Celle qui voyage avec toi|Une activité en ligne,|celle qui voyage avec toi.|Commente {mot}.|Route ou coffre, ton offre complète en légende"],
+19:["Vacances, jour 1","vdm|Vacances, jour 1|7 h 05.|« Maman, c'est les vacances ! »|Moi aussi j'aurais bien aimé.|Enfant de dos en pyjama","story|Le soir où on a dormi face à la mer|Le moteur coupé.|Le bruit des vagues.|J'ai su que je voulais garder ça.|Mer, camping-car, nuit","broll|Courses de Noël en 4x4|18 h.|Le coffre plein.|Le sapin sur le toit ?|Coffre, sacs de courses","preuve|Tu m'as écrit cette semaine ?|Tu m'as écrit cette semaine ?|Je réponds à tout le monde.|Commente {mot} si je t'ai ratée.|Téléphone, mug"],
+20:["Bilan de la semaine 3"],
+21:["Je m'y mets en janvier ?","vdm|Les enfants à la maison, jour 3|9 h.|Les Lego sont sur le clavier.|La réunion commence.|Lego sur le clavier","story|Notre Noël sur la route|Un mini-sapin sur le tableau de bord.|Le plus simple, peut-être le plus beau.|Ton Noël le plus simple ?|Petit sapin, guirlande","broll|Je travaille pendant la sieste|14 h.|La maison dort.|Sauf mes mails.|Maison calme, ordi","obj|« Je m'y mets en janvier. »|« Je m'y mets en janvier. »|Janvier peut commencer aujourd'hui, en petit.|Commente {mot}.|Calendrier, carnet"],
+22:["Mon planning de vacances","broll|Mon planning de vacances, le vrai|7 h.|Une heure le matin.|Le reste, c'est pour eux.|Carnet, planning","story|Le jour où j'ai osé me montrer|Ma voix tremblait.|Un message m'a fait continuer.|Toi, qu'est-ce qui te retient ?|3 plans : téléphone, mains, fenêtre","vdm|Les cadeaux à emballer, encore|21 h 45.|Il en reste douze.|J'en avais compté six.|Pile de cadeaux","vente|Commencer avant janvier|Pas de grand plan.|Une première étape, cette semaine.|Commente {mot}.|Mains sur le clavier"],
+23:["Je recycle mon meilleur contenu","vdm|La liste de courses de Noël|10 h.|Trois magasins.|Il manque toujours la même chose.|Liste, caddie","story|Ce que je souhaite pour 2027|Moins de bureau.|Plus de routes.|Et toi ?|Route, carnet, pins","broll|Repost de ton meilleur contenu|Même vidéo.|Nouvelle accroche.|Nouvelle légende.|Ta vidéo la plus partagée ou enregistrée du mois","preuve|Le message reçu ce matin|Le message reçu ce matin.|Il m'a fait sourire.|Commente {mot}.|Vraie capture, nom flouté"],
+24:["Veille de Noël, en douceur","vdm|24 décembre, 7 h|7 h.|Il a déjà trouvé les cadeaux.|Bonne cachette, la prochaine fois.|Placard, enfant de dos","broll|La veille de Noël, ordi fermé|18 h.|L'ordi est fermé.|Jusqu'au 26.|Ordi fermé, guirlande"],
+25:["Joyeux Noël","vdm|Le papier cadeau est partout|8 h.|Plus de papier que de cadeaux.|Joyeux Noël.|Papier par terre","broll|Noël simple, chez nous|17 h.|Une balade, un feu, la famille.|C'est tout. C'est assez.|Balade, lumière dorée"],
+26:["Relances de fin d'année","vdm|Le 26, les restes du repas|12 h.|Les restes, troisième service.|Personne ne se plaint.|Frigo, plats","story|Ce que le voyage a changé chez moi|Avant : tout prévoir.|Après : tout tient dans un coffre.|Toi, tu changerais quoi ?|Coffre du Land, sac, route","broll|Le Land Rover reprend la route|17 h.|Deux jours de pause.|Le coffre est prêt.|Land Rover, coffre","preuve|Ta réponse t'attend|Tu as commenté {mot} ?|Ta réponse t'attend en message.|Regarde tes demandes.|Téléphone posé"],
+27:["Bilan de la semaine 4"],
+28:["Mon top 3 de décembre","vdm|Les enfants à la maison, jour 10|7 h 30.|Plus de pâte à modeler que de café.|On tient.|Pâte à modeler, mug","story|Ce que décembre m'a appris|4 vidéos par jour, c'est possible.|Même avec les enfants à la maison.|Toi, tu retiens quoi ?|Calendrier, carnet, mug","broll|Le carnet de 2027 est ouvert|18 h.|Page blanche.|Pas pour longtemps.|Carnet neuf","obj|« Personne ne me regarde. »|« Personne ne me regarde. »|Au début, personne ne regardait les miennes non plus.|Commente {mot}, on commence ensemble.|Téléphone posé"],
+29:["Mon année en scènes","carrou|Mon top 3 de décembre|Slide 1 : mon top 3 de décembre.|Slide 2 : tes 3 contenus préférés, en photo.|Slide 3 : Commente {mot}.|Carrousel de 3 slides, tes vraies photos","story|Ce que je n'ai pas posté cette année|Les jours de doute.|Les nuits courtes.|Ils comptent aussi.|Fenêtre de nuit, mug, carnet","vdm|Le sapin perd ses aiguilles|18 h.|Le sapin perd ses aiguilles.|L'aspirateur abandonne aussi.|Aiguilles par terre","vente|Janvier, je t'accompagne|Tu veux commencer en janvier ?|On peut préparer ça dès cette semaine.|Commente {mot}.|Carnet, route"],
+30:["Mes intentions de janvier","vdm|30 décembre, quel jour on est ?|9 h.|Quel jour on est ?|Personne ne sait.|Calendrier","story|Mes intentions pour janvier|Plus de routes.|Moins d'écran le soir.|Et toi, ton intention ?|Carnet, route","broll|Dernier tournage de l'année|17 h.|Même mug, même coin.|Nouvelle année.|Ton coin habituel","preuve|Ce que vous m'avez écrit en décembre|Merci pour vos messages.|Je les ai tous gardés.|Commente {mot}.|Captures floutées de vrais messages"],
+31:["J'arrive en 2027 avec de l'élan","vdm|31 décembre, 7 h|7 h.|La liste des résolutions.|Déjà raturée.|Carnet raturé","story|Décembre, quatre vidéos par jour|Je n'étais pas prête.|Je l'ai fait quand même.|On se retrouve en 2027 ?|5 plans de ton mois","broll|Dernier coucher de soleil de 2026|17 h.|Le Var, le ciel, nous.|À l'année prochaine.|Ciel du soir","miroir|Et si 2027 était ton année nomade ?|Tu y penses depuis longtemps.|Tu peux commencer petit.|Commente {mot}.|Route, carnet"]
+};
+const PLANS12=["Le sapin ou la déco (même un mini-sapin sur le tableau de bord)","Les cadeaux à emballer","Le papier cadeau qui traîne","Une scène de cuisine, ou le réchaud","Les biscuits ou le gâteau","Imran vu de dos","Tes mains sur le clavier","Ton téléphone posé sur la table","Ton mug qui fume","Une balade en 4x4, la boîte aux lettres, les courses","Ton carnet ouvert","La fenêtre ou le pare-brise, la lumière du matin"];
+const DA=["Ma pièce signature est visible","Mon filtre est le bon, à la bonne intensité","Mon écriture : même police, couleur, taille, centrée en bas avec de la marge","Lumière naturelle, dans mon coin habituel","Mon début et ma fin sont les mêmes que d'habitude","Texte en trois temps : on ne peut pas tout lire d'un coup"];
+const ACC={"10 accroches VDM":["Le calendrier de l'Avent en retard","La liste de Noël a doublé","22 h, j'emballe encore des cadeaux","Le sapin dort encore dans le coffre","6 h 12, il est déjà debout","Les enfants à la maison, jour 4","Les biscuits ont encore disparu","Je travaille pendant la sieste","Le papier cadeau est partout","Une barre de réseau, un appel client"],"8 accroches storytelling":["Mon année en six secondes","Le matin où j'ai dit oui","Une année sur la route, en vrai","Le jour où j'ai failli arrêter","Ce que je n'osais pas dire","Mon premier message reçu","Le soir face à la mer","Ma première vidéo de 2026"],"6 accroches vente douce et preuve":["Le message reçu ce matin","Ce qu'on m'a écrit hier","Je commence petit, mais je commence","Mon planning de vacances, le vrai","Mon bureau tient dans un coffre","Ma journée en quatre vidéos"],"6 accroches objection":["« Je n'ai pas le temps. »","« Je ne sais pas filmer. »","« Personne ne me regarde. »","« Je m'y mets en janvier. »","« Je n'ai pas de matériel. »","« J'ai peur de me montrer. »"]};
+const TAGS="#mamannomade #digitalnomade #travailleràdistance #mamanentrepreneure #vieen4x4";
+const KEYS="travailler de partout | maman nomade | revenus en ligne | travailler depuis chez soi | assistante virtuelle";
+
+/* ---------- état ---------- */
+const DEF={done:{},edits:{},mission:{},notes:{},stats:{},da:{},open:{},prof:{mot:"NOMADE",ig:"",offre:"",piece:"Mon mug émaillé de camping",filtre:"",police:"",debut:""},week:-1,pil:"",tool:"profil"};
+let S=JSON.parse(JSON.stringify(DEF));
+try{const raw=localStorage.getItem("plan-dec-2026");if(raw)S=Object.assign(S,JSON.parse(raw));}catch(e){}
+S.prof=Object.assign({},DEF.prof,S.prof||{});
+let dbRef=null,saveT=null,writing=false,again=false;
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const sub=s=>String(s).replaceAll("{mot}",(S.prof.mot||"NOMADE").toUpperCase());
+const DAYS=["dimanche","lundi","mardi","mercredi","jeudi","vendredi","samedi"];
+const wd=d=>new Date(2026,11,d).getDay();
+const now=new Date();
+const TODAY=(now.getFullYear()===2026&&now.getMonth()===11)?now.getDate():0;
+
+function save(){
+ try{localStorage.setItem("plan-dec-2026",JSON.stringify(S));}catch(e){}
+ clearTimeout(saveT);saveT=setTimeout(push,900);
+}
+async function push(){
+ if(!dbRef)return;
+ if(writing){again=true;return;}
+ writing=true;
+ try{await dbRef.set({json:JSON.stringify(S),v:1});$("sync").textContent="Enregistré sur ton compte, sur tous tes appareils.";}
+ catch(e){$("sync").textContent="Enregistré sur cet appareil seulement.";}
+ writing=false;if(again){again=false;push();}
+}
+
+function slotsOf(d){
+ return (D[d].slice(1)).map((s,i)=>{
+  const k=d+"-"+i,a=s.split("|"),e=S.edits[k]||{};
+  const ty=a[0],pil=ty==="broll"&&ROUTE_WORDS.test(a[1]+a[5])?"route":(ty==="vdm"&&ROUTE_WORDS.test(a[1])?"route":TYPES[ty][1]);
+  return {k,i,ty,pil,h:e.h??a[1],t:[e.t0??a[2],e.t1??a[3],e.t2??a[4]],p:e.p??a[5]};
+ });
+}
+const ALL=[];for(let d=1;d<=31;d++)if(D[d].length>1)slotsOf(d).forEach(s=>ALL.push(s));
+
+/* ---------- légendes ---------- */
+const OPEN={vdm:["Personne ne parle de ce moment-là.","La version qu'on ne montre jamais.","Si tu es maman, tu connais."],broll:["Mon bureau change, l'envie reste.","Pas de bureau fixe, et ça me va.","Le vrai décor de mes journées."],story:["Je n'en avais jamais parlé.","Ce moment a tout changé.","Il m'a fallu du temps pour le raconter."],obj:["On me l'a écrit cette semaine.","Je l'ai dit aussi, avant.","La phrase que j'entends le plus."],vente:["Je te le dis simplement.","Pas de promesse, juste du concret.","Si tu hésites encore, lis ça."],preuve:["Je ne m'y attendais pas.","Ce message m'a fait sourire.","C'est pour ça que je continue."],miroir:["Si tu te reconnais, reste.","On est nombreuses dans ce cas.","Je te vois, toi qui scrolles."],carrou:["Mon mois en trois images.","Les trois qui vous ont parlé.","Garde-le pour janvier."]};
+const BODY={vdm:"Entre les clientes, l'école et les nuits courtes, je travaille depuis là où on est.",broll:"Un ordi, une connexion, et le reste se range dans le coffre.",story:"Rien d'extraordinaire. Juste une décision prise un matin, et une vie qui a changé de rythme.",obj:"Je ne te dirai pas que c'est facile. Je te dirai comment je fais, avec un enfant et peu de temps.",vente:"Je t'aide à démarrer une activité en ligne qui voyage avec toi, à ton rythme.",preuve:"Chaque message me rappelle pourquoi je partage mon quotidien ici.",miroir:"Tu n'as pas besoin de tout quitter pour commencer.",carrou:"Merci d'avoir été là tout le mois."};
+const soft=ty=>ty==="vdm"||ty==="broll";
+function capTT(s){
+ const o=OPEN[s.ty][s.k.length%3],cta=soft(s.ty)?"Abonne-toi pour suivre notre quotidien nomade.":"Commente "+sub("{mot}")+" si tu veux en savoir plus.";
+ return [o,BODY[s.ty],cta,"IG : "+(S.prof.ig||"ton compte Instagram"),TAGS].join("\n\n");
+}
+function capIG(s){
+ const o=OPEN[s.ty][(s.k.length+1)%3],cta=soft(s.ty)?"Abonne-toi pour suivre notre quotidien nomade.":"Commente "+sub("{mot}")+" et je t'écris en message.";
+ return [o,BODY[s.ty],s.t.map(sub).join(" "),cta,KEYS,"Moi c'est Charlène, maman, assistante virtuelle, et je travaille depuis là où on est.\nCharlène 🤍"].join("\n\n");
+}
+
+/* ---------- rendu ---------- */
+function weekOf(d){return WEEKS.findIndex(w=>d>=w.from&&d<=w.to);}
+if(S.week<0)S.week=Math.max(0,weekOf(TODAY||1));
+function header(){
+ const tot=ALL.length,dn=ALL.filter(s=>S.done[s.k]).length;
+ $("cnt").textContent=dn+"/"+tot;
+ const r=58,c=2*Math.PI*r;$("ring").setAttribute("stroke-dasharray",(c*dn/tot)+" "+c);
+ const counts={};ALL.forEach(s=>counts[s.pil]=(counts[s.pil]||0)+1);
+ const keys=Object.keys(PIL).filter(k=>counts[k]).sort((a,b)=>counts[b]-counts[a]);
+ $("mix").innerHTML=keys.map(k=>`<i style="width:${counts[k]/tot*100}%;background:${PIL[k].c}" title="${PIL[k].n}"></i>`).join("");
+ $("legend").innerHTML=keys.map(k=>`<li><span class="dot" style="background:${PIL[k].c}"></span>${PIL[k].n} ${Math.round(counts[k]/tot*100)} %</li>`).join("");
+}
+function rays(){let g="";for(let i=0;i<28;i++){const a=i/28*Math.PI*2,r1=72,r2=i%2?86:94;g+=`<line x1="${100+r1*Math.cos(a)}" y1="${100+r1*Math.sin(a)}" x2="${100+r2*Math.cos(a)}" y2="${100+r2*Math.sin(a)}" stroke="#ffc83d" stroke-width="4" stroke-linecap="round"/>`;}$("rays").innerHTML=g;}
+function weeks(){
+ $("weeks").innerHTML=WEEKS.map((w,i)=>`<button class="tab" data-w="${i}" aria-pressed="${S.week===i}"><b>${w.n}</b>${w.d}</button>`).join("");
+ $("chips").innerHTML=`<button class="chip" data-p="" aria-pressed="${!S.pil}">Tous les thèmes</button>`+Object.keys(PIL).map(k=>`<button class="chip" data-p="${k}" aria-pressed="${S.pil===k}"><span class="dot" style="background:${PIL[k].c}"></span>${PIL[k].n}</button>`).join("");
+ const w=WEEKS[S.week];$("cap").innerHTML=`<b>${w.t}</b> · cap : ${w.cap}`;
+}
+function slotHTML(s,d,editing){
+ const ce=editing?' contenteditable="true"':"",tl=SLOTS[d===24||d===25?(s.i?2:0):s.i];
+ return `<div class="slot" data-k="${s.k}"><div class="time">${tl[0]}<small>${tl[1]}</small></div><div>
+ <div class="tag"><span class="dot" style="background:${PIL[s.pil].c}"></span>${TYPES[s.ty][0]} · ${PIL[s.pil].n}</div>
+ <p class="hook" data-e="h"${ce}>${esc(editing?s.h:sub(s.h))}</p>
+ <ul class="three">${s.t.map((t,j)=>`<li><span>Temps ${j+1}</span><b data-e="t${j}"${ce} style="font-weight:400">${esc(editing?t:sub(t))}</b></li>`).join("")}</ul>
+ <p class="plan">🎬 <span data-e="p"${ce}>${esc(s.p)}</span></p>
+ <div class="row"><button class="btn main${S.done[s.k]?" on":""}" data-done="${s.k}">${S.done[s.k]?"✓ Publié":"Valider"}</button><button class="btn" data-cap="tt" data-s="${s.k}">Légende TikTok</button><button class="btn" data-cap="ig" data-s="${s.k}">Légende Insta</button></div>
+ </div></div>`;
+}
+function cards(){
+ const w=WEEKS[S.week];let h="";
+ for(let d=w.from;d<=w.to;d++){
+  const sun=D[d].length===1,ss=sun?[]:slotsOf(d),vis=S.pil?ss.filter(s=>s.pil===S.pil):ss;
+  if(S.pil&&!sun&&!vis.length)continue;
+  if(S.pil&&sun)continue;
+  const dn=ss.filter(s=>S.done[s.k]).length,all=sun?!!S.done["b"+d]:dn===ss.length;
+  const st=all?'<span class="pill ok">Fait</span>':(dn?'<span class="pill go">En cours</span>':'<span class="pill">À faire</span>');
+  const open=S.open[d]??(d===TODAY),ed=!!S.open["e"+d];
+  const tourn=!sun&&(wd(d)===2||wd(d)===6);
+  const hook=sun?"On ne crée rien de nouveau. On regarde, on reprogramme, on respire.":"« "+sub(ss[1]?ss[1].h:ss[0].h)+" »";
+  h+=`<article class="day${all?" done":""}${open?" open":""}${d===TODAY?" today":""}" data-d="${d}">
+  <button class="dh" data-open="${d}" aria-expanded="${open}"><span class="dd">${DAYS[wd(d)]} ${d} décembre${d===TODAY?" · aujourd'hui":""}</span>${st}
+  <span class="dt">Jour ${d} : ${esc(D[d][0])}</span><span class="dq">${esc(hook)}</span>
+  ${sun?"":`<span class="prog">${ss.map(s=>`<i class="${S.done[s.k]?"on":""}"></i>`).join("")} ${dn}/${ss.length} contenus${tourn?" · 🎥 tournage":""}</span>`}</button>
+  <div class="db">${sun?sunday(d):`
+   <div class="box"><h4>Mission du jour du challenge</h4><input class="in" data-mission="${d}" value="${esc(S.mission[d]||"")}" placeholder="Note ici la mission du jour donnée par ta coach"></div>
+   ${tourn?`<div class="box"><h4>🎥 Tournage de 30 min : 8 plans de 6 secondes</h4><p class="note" style="margin:0">Pioche dans tes 12 plans de décembre (onglet Ma DA). Pièce signature sur toi : ${esc(S.prof.piece||"ta pièce signature")}.</p></div>`:""}
+   <div class="box">${vis.map(s=>slotHTML(s,d,ed)).join("")}
+    <div class="row" style="margin-top:10px"><button class="btn" data-edit="${d}">${ed?"Terminer la modification":"✏️ Modifier les textes"}</button>${Object.keys(S.edits).some(k=>k.startsWith(d+"-"))?`<button class="btn" data-reset="${d}">Remettre le texte d'origine</button>`:""}</div></div>
+   <div class="box"><h4>Après publication</h4>
+    ${chk("e1"+d,"Je réponds à tous les commentaires dans l'heure")}${chk("e2"+d,"Je commente chez 5 à 10 comptes de mamans qui rêvent de bouger (1 à 2 phrases précises, sans parler de mon offre)")}${chk("e3"+d,"Contrôle DA de 30 secondes fait sur chaque vidéo")}
+   </div>`}</div></article>`;
+ }
+ $("cards").innerHTML=h||'<p class="cap">Aucune fiche pour ce thème cette semaine.</p>';
+}
+function chk(k,t){return `<label class="chk"><input type="checkbox" data-c="${k}"${S.da[k]?" checked":""}><span>${t}</span></label>`;}
+function sunday(d){
+ const st=S.stats[d]||{};
+ return `<div class="box"><h4>Mes 3 chiffres de la semaine</h4><div class="trio">${[["m","Messages et demandes reçus"],["p","Partages"],["e","Enregistrements"]].map(([k,l])=>`<label>${l}<input class="in" inputmode="numeric" data-stat="${d}:${k}" value="${esc(st[k]||"")}"></label>`).join("")}</div></div>
+ <div class="box"><h4>Le dimanche, on ne crée rien</h4>${chk("s1"+d,"Je reprogramme 1 ou 2 contenus qui ont bien marché")}${chk("s2"+d,"Je trie mes réels d'essai : je garde ceux qui se détachent")}${chk("s3"+d,"Je prépare ma liste de plans pour le tournage de mardi")}${chk("s4"+d,"Je ne regarde pas les vues d'une seule vidéo")}
+ <textarea class="in" data-note="${d}" placeholder="Ce qui a marché, ce que je garde pour la semaine prochaine">${esc(S.notes[d]||"")}</textarea>
+ <div class="row" style="margin-top:10px"><button class="btn main${S.done["b"+d]?" on":""}" data-done="b${d}">${S.done["b"+d]?"✓ Bilan fait":"Valider mon bilan"}</button></div></div>`;
+}
+function tools(){
+ const T=[["profil","Mon profil"],["da","Ma DA"],["acc","Accroches"],["leg","Légendes"],["prompt","Prompt Claude"]];
+ $("ttabs").innerHTML=T.map(([k,l])=>`<button class="tab" data-t="${k}" aria-pressed="${S.tool===k}">${l}</button>`).join("");
+ T.forEach(([k])=>$("p-"+k).classList.toggle("on",S.tool===k));
+ document.querySelectorAll("[data-f]").forEach(i=>{if(document.activeElement!==i)i.value=S.prof[i.dataset.f]||"";});
+ $("dachk").innerHTML=DA.map((t,i)=>chk("da"+i,i===0&&S.prof.piece?t+" ("+esc(S.prof.piece)+")":t)).join("");
+ $("plans12").innerHTML=PLANS12.map(p=>`<li>${p}</li>`).join("");
+ $("accs").innerHTML=Object.entries(ACC).map(([t,l])=>`<div class="box"><h4>${t}</h4><ul class="list">${l.map(a=>`<li>${a}</li>`).join("")}</ul></div>`).join("");
+ const m=sub("{mot}"),ig=S.prof.ig||"ton compte Instagram";
+ $("legtt").textContent=`Personne ne parle de ce moment-là.\n\nEntre les cadeaux, l'école et les clientes, j'ai décidé de ne plus attendre janvier.\n\nCommente ${m} si tu veux en savoir plus.\n\nIG : ${ig}\n\n${TAGS}`;
+ $("legig").textContent=`On ne voit jamais cette partie-là.\n\nUn ordi dans le coffre, un enfant à côté, et des journées qui ne ressemblent à aucune autre.\nCe n'est pas toujours simple. Mais c'est la vie que j'ai choisie.\n\nCommente ${m} ou abonne-toi pour suivre notre quotidien nomade.\n\n${KEYS}\n\nMoi c'est Charlène, maman, assistante virtuelle, et je travaille depuis là où on est.\nCharlène 🤍`;
+ $("prompt").textContent=`Tu es une experte en contenus courts TikTok et Instagram pour des mamans.\nMon contexte : je suis Charlène, maman d'un petit garçon, assistante virtuelle à distance, j'ai voyagé un an en camping-car et je vis maintenant dans le Var avec un 4x4 pour les week-ends. Je m'adresse aux mamans qui rêvent de travailler de partout et de vivre plus libres (les digitales nomades). Mon offre en deux phrases : ${S.prof.offre||"[ton offre]"}. Mon mot à commenter : ${m}.\nÉcris-moi 10 accroches de 5 à 6 mots, avec une heure ou un objet + une situation concrète de décembre (cadeaux, enfants à la maison, fatigue, compte, janvier, route, 4x4). Pas de phrase de coach, pas de jargon.\nPour 3 d'entre elles, écris le texte en trois temps à afficher à l'écran (temps 1 : l'heure, temps 2 : la situation, temps 3 : la chute) et une légende courte : une phrase cash, 1 à 3 phrases, un appel à commenter ${m}, une ligne Instagram (${ig}), 5 hashtags.\nNe promets aucun résultat et n'invente aucun chiffre ni aucun témoignage.`;
+}
+function render(){header();weeks();cards();tools();}
+
+/* ---------- interactions ---------- */
+let tt;function toast(t){$("toast").textContent=t;$("toast").classList.add("on");clearTimeout(tt);tt=setTimeout(()=>$("toast").classList.remove("on"),1800);}
+async function copy(t){try{await navigator.clipboard.writeText(t);toast("Copié ✓");}catch(e){const a=document.createElement("textarea");a.value=t;document.body.appendChild(a);a.select();try{document.execCommand("copy");toast("Copié ✓");}catch(_){toast("Sélectionne le texte pour le copier");}a.remove();}}
+const find=k=>ALL.find(s=>s.k===k)&&slotsOf(+k.split("-")[0]).find(s=>s.k===k);
+document.addEventListener("click",e=>{
+ const b=e.target.closest("button");if(!b)return;
+ const ds=b.dataset;
+ if(ds.w!==undefined){S.week=+ds.w;save();weeks();cards();}
+ else if(ds.p!==undefined){S.pil=ds.p;save();weeks();cards();}
+ else if(ds.t){S.tool=ds.t;save();tools();}
+ else if(ds.open){const d=ds.open;S.open[d]=!(S.open[d]??(+d===TODAY));save();cards();}
+ else if(ds.done){S.done[ds.done]=!S.done[ds.done];save();header();cards();if(S.done[ds.done])toast("Bravo 🤍");}
+ else if(ds.edit){S.open["e"+ds.edit]=!S.open["e"+ds.edit];save();cards();}
+ else if(ds.reset){Object.keys(S.edits).forEach(k=>{if(k.startsWith(ds.reset+"-"))delete S.edits[k];});save();cards();}
+ else if(ds.cap){const s=find(ds.s);if(s)copy(ds.cap==="tt"?capTT(s):capIG(s));}
+ else if(ds.copy){copy($(ds.copy).textContent);}
+ else if(b.id==="dareset"){DA.forEach((_,i)=>delete S.da["da"+i]);save();tools();}
+});
+document.addEventListener("change",e=>{const c=e.target.dataset.c;if(c){S.da[c]=e.target.checked;save();}});
+document.addEventListener("input",e=>{
+ const t=e.target,ds=t.dataset;
+ if(ds.f){S.prof[ds.f]=t.value;save();header();tools();}
+ else if(ds.mission){S.mission[ds.mission]=t.value;save();}
+ else if(ds.note){S.notes[ds.note]=t.value;save();}
+ else if(ds.stat){const[d,k]=ds.stat.split(":");S.stats[d]=Object.assign({},S.stats[d],{[k]:t.value});save();}
+});
+document.addEventListener("focusout",e=>{
+ const t=e.target;if(!t.isContentEditable||!t.dataset.e)return;
+ const k=t.closest(".slot").dataset.k;S.edits[k]=Object.assign({},S.edits[k],{[t.dataset.e]:t.textContent.trim()});save();
+});
+document.addEventListener("change",e=>{if(e.target.dataset.f)render();});
+
+rays();render();
+
+/* ---------- synchro compte ---------- */
+(async()=>{
+ try{
+  const c=window.claude;if(!c||!c.use)return;
+  const [db,user]=await Promise.all([c.use("db"),c.use("user")]);
+  if(!db||!user)return;
+  const id=await user.id();if(!id)return;
+  dbRef=db.collection("data/users/"+id).doc("decembre-2026");
+  const snap=await dbRef.get();
+  if(snap.exists){const v=snap.data();if(v&&v.json){const r=JSON.parse(v.json);S=Object.assign(JSON.parse(JSON.stringify(DEF)),r);S.prof=Object.assign({},DEF.prof,r.prof||{});try{localStorage.setItem("plan-dec-2026",JSON.stringify(S));}catch(e){}render();}}
+  $("sync").textContent="Tes coches sont enregistrées sur ton compte, sur tous tes appareils.";
+ }catch(e){}
+})();
+}
+</script>
+</body>
+</html>
