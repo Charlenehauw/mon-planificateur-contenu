@@ -1,52 +1,6 @@
 # Posts LinkedIn · 1 par semaine (mardi 8h31)
 
-## 1 · Mardi 15 décembre · Organisation
-J'ai géré l'agenda de dizaines d'entrepreneuses.
-Le problème n'est presque jamais le manque de temps.
-
-C'est l'absence de système.
-
-Quand tout est dans ta tête, chaque tâche te coûte deux fois : une fois pour t'en souvenir, une fois pour la faire.
-
-Le système que je mets en place avec mes clientes tient en 4 points :
-→ Tout noter au même endroit (pas sur 4 applis et 3 post-it)
-→ 3 priorités par jour, pas 15
-→ Des créneaux protégés, traités comme un rendez-vous client
-→ 30 minutes de revue chaque vendredi
-
-Rien de révolutionnaire. Mais appliqué chaque semaine, ça change tout.
-
-Et toi, c'est quoi le pilier de ton organisation ?
-
-👉 Des astuces concrètes chaque semaine sur Instagram : @hwl.assistantevirtuelle
-🌐 https://hwl-assistante.com
-
-#organisation #entrepreneuriat #productivite #gestiondutemps
-
----
-
-## 2 · Mardi 22 décembre · IA
-« L'IA ne m'a fait gagner aucune minute. »
-
-C'est ce qu'on m'a dit cette semaine. Et je comprends : une consigne vague donne une réponse fade.
-
-La structure de prompt que j'utilise au quotidien :
-1. Le contexte : qui tu es, pour qui tu travailles
-2. Le rôle : « tu es une assistante administrative… »
-3. La tâche : précise, avec un objectif
-4. Le format : liste, mail, tableau, nombre de mots
-5. Un exemple de ce que tu attends
-
-Et une règle que je ne négocie jamais : je relis tout. L'IA fait le brouillon, l'humain fait la différence.
-
-Quelle tâche as-tu déjà confiée à l'IA avec succès ?
-
-👉 Mes prompts et astuces IA sur Instagram : @hwl.assistantevirtuelle
-🌐 https://hwl-assistante.com
-
-#intelligenceartificielle #IA #productivite #entrepreneuriat
-
----
+(Posts du 15/12 et du 22/12 retirés)
 
 ## 3 · Mardi 29 décembre · Création de contenu
 Publier régulièrement sans y passer ses soirées, c'est possible.
