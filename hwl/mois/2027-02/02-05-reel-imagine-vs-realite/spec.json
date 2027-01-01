@@ -1,0 +1,52 @@
+{
+ "scenes": [
+  {
+   "dur": 3.2,
+   "type": "hook",
+   "k": "Déléguer ton admin",
+   "T": "Ce que <em>tu imagines</em>",
+   "size": "m",
+   "S": "vs ce qui se passe vraiment",
+   "star": true
+  },
+  {
+   "dur": 5.0,
+   "type": "list",
+   "k": "Tu imagines…",
+   "T": "Le <em>chaos</em>",
+   "size": "m",
+   "items": [
+    "Tout réexpliquer 10 fois",
+    "Perdre le fil de tes mails",
+    "Ne plus savoir qui fait quoi"
+   ]
+  },
+  {
+   "dur": 5.0,
+   "type": "list",
+   "k": "En vrai…",
+   "T": "Le <em>soulagement</em>",
+   "size": "m",
+   "items": [
+    "Un brief, une seule fois",
+    "Tu valides, je m'occupe du reste",
+    "Un récap clair chaque semaine"
+   ]
+  },
+  {
+   "dur": 3.8,
+   "type": "big",
+   "T": "Tu retrouves<br><span class=hl>tes soirées</span>",
+   "size": "m",
+   "S": "et une tête plus légère"
+  },
+  {
+   "dur": 4.8,
+   "type": "cta",
+   "T": "On en <em>parle</em> ?",
+   "size": "m",
+   "btn": "Commente BRAS DROIT",
+   "S": "je t'écris en privé"
+  }
+ ]
+}

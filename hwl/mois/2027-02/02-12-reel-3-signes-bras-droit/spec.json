@@ -1,0 +1,48 @@
+{
+ "scenes": [
+  {
+   "dur": 3.4,
+   "type": "hook",
+   "k": "Entrepreneuse débordée ?",
+   "T": "3 signes qu'il te faut <em>un bras droit</em>",
+   "size": "s",
+   "star": true
+  },
+  {
+   "dur": 6.8,
+   "type": "list",
+   "numbered": true,
+   "k": "Tu te reconnais ?",
+   "T": "Si tu coches <em>2 cases</em>…",
+   "size": "s",
+   "items": [
+    "Ton admin se fait le soir, ou le week‑end",
+    "Tu rates des mails (et des clientes)",
+    "Tes projets attendent depuis des mois"
+   ]
+  },
+  {
+   "dur": 4.0,
+   "type": "big",
+   "T": "Ce n'est pas<br><span class=hl>un problème</span><br>d'organisation",
+   "size": "m",
+   "S": "c'est un manque de temps."
+  },
+  {
+   "dur": 5.0,
+   "type": "text",
+   "k": "Le Bras Droit",
+   "T": "Je prends <em>le relais</em>",
+   "size": "m",
+   "B": "Mails, agenda, factures et relances, projets, réseaux, outils IA. <b>Sur‑mesure.</b>"
+  },
+  {
+   "dur": 4.8,
+   "type": "cta",
+   "T": "On en <em>parle</em> ?",
+   "size": "m",
+   "btn": "Commente BRAS DROIT",
+   "S": "je t'envoie les détails en privé"
+  }
+ ]
+}

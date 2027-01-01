@@ -1,0 +1,56 @@
+{
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "Coulisses · semaine type",
+   "title": "Bras droit d'une <em>wedding planner</em>",
+   "body": "Après les salons, les demandes affluent. Voilà ce que je prends en main, jour par jour.",
+   "spark": true
+  },
+  {
+   "type": "text",
+   "kicker": "Lundi",
+   "title": "La boîte mail <em>triée</em>",
+   "body": "Réponses types aux demandes de devis, relances des couples qui n'ont pas répondu.",
+   "ill": "inbox"
+  },
+  {
+   "type": "text",
+   "kicker": "Mardi",
+   "title": "L'agenda <em>calé</em>",
+   "body": "Rendez-vous, visites de lieux, dégustations… <b>et tes soirées restent libres</b>.",
+   "ill": "agenda"
+  },
+  {
+   "type": "text",
+   "kicker": "Mercredi",
+   "title": "Les prestataires <em>suivis</em>",
+   "body": "Traiteur, photographe, fleuriste : chaque devis suivi dans un tableau clair, partagé avec toi.",
+   "cards": [
+    "Demandé",
+    "En attente",
+    "Validé"
+   ]
+  },
+  {
+   "type": "text",
+   "kicker": "Jeudi",
+   "title": "Factures <em>et acomptes</em>",
+   "body": "Factures envoyées, acomptes suivis, relances faites <b>avec tact</b>.",
+   "ill": "facture"
+  },
+  {
+   "type": "text",
+   "kicker": "Vendredi",
+   "title": "Ton récap <em>de la semaine</em>",
+   "body": "Ce qui est fait, ce qui t'attend, ce que tu dois valider. <b>Tout est clair, rien n'est dans ta tête.</b>",
+   "ill": "coeur"
+  },
+  {
+   "type": "cta",
+   "title": "Toi, tu gardes <em>le meilleur</em>",
+   "btn": "Commente BRAS DROIT",
+   "script": "je t'explique comment on s'organise,<br>en privé."
+  }
+ ]
+}

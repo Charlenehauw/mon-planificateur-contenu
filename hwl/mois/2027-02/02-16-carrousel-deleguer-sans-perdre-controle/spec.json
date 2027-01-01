@@ -1,0 +1,60 @@
+{
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "« Et si je perds le contrôle ? »",
+   "title": "Déléguer <em>sans lâcher</em> la barre",
+   "body": "Les 5 règles de ma méthode.",
+   "ill": "coeur"
+  },
+  {
+   "type": "text",
+   "kicker": "Règle 1",
+   "title": "Tu gardes <em>les clés</em>",
+   "body": "Tes accès restent à ton nom. Tu les partages, et <b>tu peux les retirer quand tu veux</b>.",
+   "ill": "agenda"
+  },
+  {
+   "type": "text",
+   "kicker": "Règle 2",
+   "title": "Rien ne part <em>sans toi</em>",
+   "body": "Au début, tu valides tout. Ensuite, on décide ensemble de ce que je peux envoyer seule.",
+   "cards": [
+    "Semaine 1 : tu valides tout",
+    "Ensuite : on fixe les règles",
+    "Toujours : tu gardes la main"
+   ]
+  },
+  {
+   "type": "text",
+   "kicker": "Règle 3",
+   "title": "Un point <em>chaque semaine</em>",
+   "body": "Un court rendez-vous pour faire le bilan et fixer les priorités. <b>Tu sais toujours où on en est.</b>",
+   "ill": "horloge"
+  },
+  {
+   "type": "text",
+   "kicker": "Règle 4",
+   "title": "Tout est <em>noté</em>",
+   "body": "Un tableau de suivi partagé :",
+   "cards": [
+    "Ce qui est fait",
+    "Ce qui est en cours",
+    "Ce qui attend ta validation"
+   ]
+  },
+  {
+   "type": "text",
+   "kicker": "Règle 5",
+   "title": "La discrétion, <em>toujours</em>",
+   "body": "Tes données et celles de tes clientes restent confidentielles. <b>C'est la base de mon métier.</b>",
+   "ill": "facture"
+  },
+  {
+   "type": "cta",
+   "title": "Tu délègues, <em>tu décides</em>",
+   "btn": "Commente BRAS DROIT",
+   "script": "je t'envoie les détails en privé."
+  }
+ ]
+}

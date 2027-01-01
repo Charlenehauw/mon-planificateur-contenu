@@ -1,66 +1,46 @@
 {
-"scenes": [
-{
-"dur": 3.8,
-"type": "hook",
-"k": "Artisans · couples d'artisans",
-"T": "Tes devis<br>partent<br><em>le dimanche soir</em> ?",
-"size": "m",
-"star": true
-},
-{
-"dur": 5.2,
-"type": "notifs",
-"T": "Pendant que tu es<br><em>sur le chantier</em>",
-"size": "s",
-"notifs": [
-[
-"phone",
-"Appel manqué",
-"nouveau client"
-],
-[
-"mail",
-"Demande de devis",
-"salle de bain"
-],
-[
-"facture",
-"Facture à relancer",
-"échue depuis 8 jours"
-],
-[
-"agenda",
-"Visite à caler",
-"cette semaine"
-]
-]
-},
-{
-"dur": 4.2,
-"type": "big",
-"T": "Le chantier,<br>c'est <span class=hl>ton métier</span>.<br>Le reste,<br>c'est le mien.",
-"size": "s"
-},
-{
-"dur": 5.4,
-"type": "list",
-"k": "Ce que je peux gérer",
-"T": "Depuis<br><em>mon bureau</em>",
-"size": "m",
-"items": [
-"La mise en forme de tes devis",
-"Tes factures et tes relances",
-"Tes mails et ton agenda"
-]
-},
-{
-"type": "cta",
-"btn": "Commente BRAS DROIT",
-"S": "je t'envoie les détails en privé",
-"dur": 5.4,
-"T": "Tes dimanches,<br><em>en famille</em>",
-"size": "m"
-}
-]
+ "scenes": [
+  {
+   "dur": 3.6,
+   "type": "hook",
+   "k": "Artisans & couples d'artisans",
+   "T": "Ton devis part <em>3 jours</em> après la visite ?",
+   "size": "s",
+   "star": true
+  },
+  {
+   "dur": 4.6,
+   "type": "text",
+   "k": "Le soir, au bureau",
+   "T": "Le chantier,<br><em>puis l'admin</em>",
+   "size": "m",
+   "B": "Devis, factures, relances, mails… <b>après une journée sur le terrain</b>."
+  },
+  {
+   "dur": 6.0,
+   "type": "list",
+   "k": "Ce que je prends en charge",
+   "T": "Pendant que<br><em>tu bosses</em>",
+   "size": "m",
+   "items": [
+    "Devis mis en forme et envoyés",
+    "Factures et relances suivies",
+    "Mails et appels triés"
+   ]
+  },
+  {
+   "dur": 3.8,
+   "type": "big",
+   "T": "Toi sur le chantier,<br><span class=hl>moi sur l'admin</span>",
+   "size": "s"
+  },
+  {
+   "dur": 4.8,
+   "type": "cta",
+   "T": "On s'y <em>met</em> ?",
+   "size": "m",
+   "btn": "Commente BRAS DROIT",
+   "S": "je t'écris en privé"
+  }
+ ]
 }

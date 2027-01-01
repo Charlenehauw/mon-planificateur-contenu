@@ -52,6 +52,8 @@ body{width:1080px;height:1920px;background:#F0EFEE;font-family:Inter;color:#2F34
 .center{text-align:center;align-items:center}
 .handle{position:absolute;bottom:130px;left:0;right:0;text-align:center;font:400 30px Inter;color:#8A8F94}
 .sp{position:absolute}
+.grid{display:grid;gap:6px;margin-top:40px;justify-content:center}
+.grid span{font:400 58px/1 Anton;color:#4E6F94;width:70px;height:78px;display:flex;align-items:center;justify-content:center;background:#fff;border-radius:14px;opacity:0;box-shadow:0 4px 10px rgba(78,111,148,.08)}
 """
 
 STAR = '<svg width="{s}" height="{s}" viewBox="0 0 100 100"><path d="M50 0 C55 35 65 45 100 50 C65 55 55 65 50 100 C45 65 35 55 0 50 C35 45 45 35 50 0Z" fill="#E6B93A"/>{face}</svg>'
@@ -92,6 +94,10 @@ def scene_html(s, i):
     elif t == "quiz":
         ops = "".join(f'<div class="op" data-on="{1 if n == s.get("pick",1) else 0}"><b>{"ABC"[n]}</b>{o}</div>' for n, o in enumerate(s["options"]))
         body = k + f'<div class="q"><div class="qh"><span>{s["head"]}</span><span class="qn">{s["qnum"]}</span></div><div class="qp"><div></div></div><div class="qq">{s["question"]}</div>{ops}</div>' + S
+    elif t == "grid":
+        cols = len(s["rows"][0])
+        cells = "".join(f'<span data-r="{r}">{ch}</span>' for r, row in enumerate(s["rows"]) for ch in row)
+        body = k + T + f'<div class="grid" style="grid-template-columns:repeat({cols},70px)">{cells}</div>' + S
     elif t == "cta":
         body = k + T + f'<div><div class="btnx">{s["btn"]}</div></div>' + S + f'<div style="margin-top:56px" class="st">{STAR.format(s=170, face=FACE)}</div>'
     return f'<div class="{cls}" id="s{i}" data-type="{t}">{body}</div>'
@@ -110,6 +116,7 @@ window.render=function(t){
   el.querySelectorAll('.it,.nt').forEach((l,k)=>{const d=(lt-0.55-k*0.6)/0.4; l.style.opacity=Math.max(0,Math.min(1,d)); l.style.transform=l.classList.contains('nt')?`translateY(${-50*(1-back(d))}px) scale(${0.92+0.08*back(d)})`:`translateX(${60*(1-ease(d))}px)`});
   el.querySelectorAll('.hl').forEach((h,k)=>{h.style.backgroundSize=`${100*ease((lt-0.6-k*0.5)/0.6)}% 40%`});
   el.querySelectorAll('.op').forEach((p,k)=>{const d=(lt-0.5-k*0.25)/0.35; p.style.opacity=Math.max(0,Math.min(1,d)); p.classList.toggle('on', p.dataset.on=='1' && lt>2.2)});
+  el.querySelectorAll('.grid span').forEach(c=>{const d=(lt-0.4-(+c.dataset.r)*0.12)/0.3; c.style.opacity=Math.max(0,Math.min(1,d));});
   const qp=el.querySelector('.qp div'); if(qp) qp.style.width=(20+10*ease((lt-2.4)/0.5))+'%';
   const btn=el.querySelector('.btnx'); if(btn){const d=ease((lt-0.4)/0.5); btn.style.transform=`scale(${(0.7+0.3*back((lt-0.4)/0.5))*(1+0.035*Math.sin(lt*6))})`; btn.style.opacity=d;}
   el.querySelectorAll('.st').forEach(s=>{s.style.transform=`scale(${1+0.08*Math.sin(t*3)}) rotate(${Math.sin(t*1.5)*14}deg)`});

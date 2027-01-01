@@ -1,0 +1,56 @@
+{
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "Bras Droit",
+   "title": "L'appel découverte, <em>concrètement</em>",
+   "body": "Gratuit et sans engagement. Voilà comment ça se passe.",
+   "ill": "agenda"
+  },
+  {
+   "type": "text",
+   "kicker": "Étape 1",
+   "title": "Tu commentes <em>BRAS DROIT</em>",
+   "body": "Je t'écris en privé pour caler un créneau <b>qui t'arrange</b>.",
+   "ill": "inbox"
+  },
+  {
+   "type": "text",
+   "kicker": "Étape 2",
+   "title": "On fait <em>le tour</em>",
+   "body": "Ce qui te prend du temps, ce qui te pèse, ce que tu ne veux plus faire :",
+   "cards": [
+    "Mails et agenda",
+    "Factures et relances",
+    "Réseaux et outils"
+   ]
+  },
+  {
+   "type": "text",
+   "kicker": "Étape 3",
+   "title": "Je te dis <em>franchement</em>",
+   "body": "Si le Bras Droit est fait pour toi… ou si une formule plus légère suffit. <b>Pas de vente forcée.</b>",
+   "ill": "coeur"
+  },
+  {
+   "type": "text",
+   "kicker": "Étape 4",
+   "title": "Tu reçois <em>ta proposition</em>",
+   "body": "Les missions, l'organisation, le tarif. <b>Tu prends le temps d'y réfléchir.</b>",
+   "ill": "facture"
+  },
+  {
+   "type": "text",
+   "kicker": "Étape 5",
+   "title": "On démarre <em>en douceur</em>",
+   "body": "Accès, outils, priorités : la première semaine pose les bases. <b>Toi, tu souffles.</b>",
+   "ill": "horloge"
+  },
+  {
+   "type": "cta",
+   "title": "Prête à <em>souffler</em> ?",
+   "btn": "Commente BRAS DROIT",
+   "script": "je t'écris en privé."
+  }
+ ]
+}

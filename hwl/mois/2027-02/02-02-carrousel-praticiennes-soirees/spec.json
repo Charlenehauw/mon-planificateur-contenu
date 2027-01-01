@@ -1,0 +1,72 @@
+{
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "Instituts & praticiennes",
+   "title": "Agenda plein, <em>soirées pleines</em>",
+   "body": "5 tâches qui te suivent jusqu'au canapé… et comment t'en libérer.",
+   "ill": "agenda"
+  },
+  {
+   "type": "text",
+   "kicker": "01 · Les messages",
+   "title": "Les demandes <em>de RDV</em>",
+   "body": "Insta, WhatsApp, SMS, répondeur… Tu réponds entre deux soins, puis <b>le soir pour rattraper</b>.",
+   "cards": [
+    "Des réponses types prêtes",
+    "Ton lien de réservation en bio",
+    "2 créneaux de réponse par jour"
+   ]
+  },
+  {
+   "type": "text",
+   "kicker": "02 · Les lapins",
+   "title": "Les RDV <em>non honorés</em>",
+   "body": "Un créneau vide, c'est du chiffre perdu. Et souvent, <b>un simple rappel aurait suffi</b>.",
+   "cards": [
+    "Un rappel automatique la veille",
+    "Une règle d'annulation claire",
+    "Une liste d'attente pour remplir"
+   ]
+  },
+  {
+   "type": "text",
+   "kicker": "03 · La compta",
+   "title": "Factures <em>et caisse</em>",
+   "body": "Le pointage de fin de mois qui traîne… <b>jusqu'au mois suivant</b>.",
+   "cards": [
+    "Un point caisse par semaine",
+    "Tes justificatifs classés au fil de l'eau",
+    "Ta déclaration Urssaf notée à l'agenda"
+   ]
+  },
+  {
+   "type": "text",
+   "kicker": "04 · Les commandes",
+   "title": "Stock <em>et fournisseurs</em>",
+   "body": "Tu découvres qu'il manque un produit… <b>le matin du soin</b>.",
+   "cards": [
+    "Un inventaire express le lundi",
+    "Des commandes groupées",
+    "Des seuils d'alerte notés"
+   ]
+  },
+  {
+   "type": "text",
+   "kicker": "05 · Instagram",
+   "title": "Tes réseaux <em>à 23h</em>",
+   "body": "Tu sais que c'est important. Mais après une journée debout, <b>c'est la tâche de trop</b>.",
+   "cards": [
+    "Un thème par semaine",
+    "Tes contenus préparés d'avance",
+    "Une publication programmée"
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Laquelle te pèse <em>le plus</em> ?",
+   "btn": "Enregistre",
+   "script": "Et si tu veux tout déléguer :<br>c'est mon métier."
+  }
+ ]
+}

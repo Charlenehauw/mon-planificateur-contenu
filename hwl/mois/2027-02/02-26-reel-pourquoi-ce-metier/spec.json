@@ -1,0 +1,44 @@
+{
+ "scenes": [
+  {
+   "dur": 3.2,
+   "type": "hook",
+   "k": "Depuis 2019",
+   "T": "Pourquoi je fais<br><em>ce métier</em>",
+   "size": "m",
+   "star": true
+  },
+  {
+   "dur": 5.0,
+   "type": "text",
+   "k": "Mon choix",
+   "T": "Être là <em>pour eux</em>",
+   "size": "m",
+   "B": "Ce métier m'a permis d'être présente pour mes enfants… <b>et de voyager</b>."
+  },
+  {
+   "dur": 5.0,
+   "type": "text",
+   "k": "Un an en camping-car",
+   "T": "La route <em>m'a appris</em>",
+   "size": "m",
+   "B": "À m'organiser avec peu : un ordi, une connexion, <b>et un vrai système</b>."
+  },
+  {
+   "dur": 5.0,
+   "type": "text",
+   "k": "Aujourd'hui, dans le Var",
+   "T": "Maman de<br><em>deux garçons</em>",
+   "size": "m",
+   "B": "Je sais ce que c'est, une journée qui déborde. <b>Alors j'allège la tienne.</b>"
+  },
+  {
+   "dur": 4.8,
+   "type": "cta",
+   "T": "Et toi, <em>ton quotidien</em> ?",
+   "size": "s",
+   "btn": "Commente BRAS DROIT",
+   "S": "raconte-moi, en privé"
+  }
+ ]
+}

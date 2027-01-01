@@ -1,0 +1,40 @@
+{
+ "scenes": [
+  {
+   "dur": 3.6,
+   "type": "hook",
+   "k": "Petit jeu",
+   "T": "Le premier mot <em>que tu vois</em>",
+   "size": "m",
+   "S": "c'est ce dont tu as besoin en février",
+   "star": true
+  },
+  {
+   "dur": 11.0,
+   "type": "grid",
+   "k": "Regarde bien…",
+   "rows": [
+    "LIBERTEGGZX",
+    "ZZPFAMILLEF",
+    "HGQNZJBEKUH",
+    "CLARTEBQPSF",
+    "NUJUMQMUKEM",
+    "VTEMPSMIKRE",
+    "ZUBBNCALMEN",
+    "ZNKUXUUIFNE",
+    "REPOSMABGIR",
+    "MZKQKZIRBTG",
+    "ZUFGVKDEZEI",
+    "JWQFVXEVFJE"
+   ]
+  },
+  {
+   "dur": 5.6,
+   "type": "cta",
+   "T": "Écris ton mot <em>en commentaire</em>",
+   "size": "s",
+   "btn": "Ton mot ?",
+   "S": "je te lis, promis"
+  }
+ ]
+}

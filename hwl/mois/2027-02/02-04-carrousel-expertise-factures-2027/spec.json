@@ -1,0 +1,59 @@
+{
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "Micro-entrepreneuse",
+   "title": "Tes factures <em>en 2027</em> : ce qui change",
+   "body": "3 points à vérifier dès maintenant.",
+   "ill": "facture"
+  },
+  {
+   "type": "text",
+   "kicker": "01 · Depuis le 1er janvier 2027",
+   "title": "La mention <em>TVA</em> change",
+   "body": "Tu es en franchise en base de TVA ? La mention de référence devient :",
+   "cards": [
+    "« TVA non applicable, art. L. 233-3 du CIBS »"
+   ]
+  },
+  {
+   "type": "text",
+   "kicker": "Pas de panique",
+   "title": "L'ancienne <em>reste tolérée</em>",
+   "body": "« Art. 293 B du CGI » peut encore être utilisée <b>jusqu'au 30 juin 2028</b>. Le plus simple : mettre ton modèle de facture à jour dès maintenant.",
+   "ill": "coeur"
+  },
+  {
+   "type": "text",
+   "kicker": "02 · Depuis septembre 2026",
+   "title": "Tu dois pouvoir <em>recevoir</em>",
+   "body": "Toutes les entreprises doivent pouvoir <b>recevoir des factures électroniques</b> via une plateforme agréée. Tu as choisi la tienne ?",
+   "ill": "inbox"
+  },
+  {
+   "type": "text",
+   "kicker": "03 · Le 1er septembre 2027",
+   "title": "Tu devras <em>émettre</em>",
+   "body": "Pour les TPE et micro-entreprises : <b>émission de factures électroniques</b> et e-reporting. Entre pros, un PDF par mail ne suffira plus.",
+   "ill": "calendrier"
+  },
+  {
+   "type": "text",
+   "kicker": "Nouvelles données",
+   "title": "Ce que tes factures <em>devront porter</em>",
+   "body": "Avec la facture électronique, de nouvelles mentions arrivent :",
+   "cards": [
+    "Le SIREN de ton client pro",
+    "La nature : biens, services ou les deux",
+    "L'adresse de livraison si elle diffère"
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Ta check-list <em>2027</em>",
+   "btn": "Enregistre",
+   "script": "Pas le temps de tout mettre à jour ?<br>C'est mon métier.",
+   "note": "Infos générales au 1er janvier 2027 · sources en légende"
+  }
+ ]
+}

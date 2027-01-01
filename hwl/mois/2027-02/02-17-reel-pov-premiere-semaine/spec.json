@@ -1,0 +1,65 @@
+{
+ "scenes": [
+  {
+   "dur": 3.2,
+   "type": "hook",
+   "k": "POV",
+   "T": "Ta première semaine <em>avec moi</em>",
+   "size": "m",
+   "star": true
+  },
+  {
+   "dur": 6.4,
+   "type": "notifs",
+   "k": "Lundi → mercredi",
+   "notifs": [
+    [
+     "chat",
+     "Lundi · Appel de lancement",
+     "On liste tes priorités"
+    ],
+    [
+     "mail",
+     "Mardi · Boîte mail triée",
+     "Tes réponses types sont prêtes"
+    ],
+    [
+     "agenda",
+     "Mercredi · Agenda calé",
+     "Tes soirées sont protégées"
+    ]
+   ]
+  },
+  {
+   "dur": 5.4,
+   "type": "notifs",
+   "k": "Jeudi → vendredi",
+   "notifs": [
+    [
+     "facture",
+     "Jeudi · Factures à jour",
+     "Les relances sont prêtes"
+    ],
+    [
+     "cadeau",
+     "Vendredi · Ton récap",
+     "Tu sais tout, sans rien chercher"
+    ]
+   ]
+  },
+  {
+   "dur": 3.6,
+   "type": "big",
+   "T": "Et toi ?<br>Tu <span class=hl>respires</span>.",
+   "size": "m"
+  },
+  {
+   "dur": 4.8,
+   "type": "cta",
+   "T": "On <em>commence</em> ?",
+   "size": "m",
+   "btn": "Commente BRAS DROIT",
+   "S": "je t'explique tout en privé"
+  }
+ ]
+}
